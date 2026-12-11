@@ -1,0 +1,155 @@
+{
+  "exam": {
+    "notification": "11/2026",
+    "sourceStatus": "verified",
+    "sourceUrl": "https://tnpsc.gov.in/document/english/group_english.pdf",
+    "clause6_2Note": "Clause 6.2 says there is no translation part, while Annexure III Unit VI lists Translation (5 questions). TNPSC clarification was not found; this app labels Unit VI as a syllabus-listed practice area and does not present the conflict as resolved."
+  },
+  "id": "GENERAL_ENGLISH",
+  "name": {
+    "en": "General English (eligible candidates only)",
+    "ta": "பொது ஆங்கிலம் (தகுதியுள்ள தேர்வர்களுக்கு மட்டும்)"
+  },
+  "eligibility": {
+    "en": "Differently abled candidates, irrespective of disability percentage, who studied only English in their Board/University may opt for this route after declaring the required details and uploading the prescribed disability certificate.",
+    "ta": "வாரியம்/பல்கலைக்கழகத்தில் ஆங்கிலம் மட்டும் பயின்ற மாற்றுத்திறனாளித் தேர்வர்கள், தேவையான விவரங்களையும் குறிப்பிட்ட மாற்றுத்திறனாளிச் சான்றிதழையும் சமர்ப்பித்து இந்த வழியைத் தேர்வு செய்யலாம்."
+  },
+  "questionCount": 100,
+  "marks": 150,
+  "qualifyingMarks": 60,
+  "units": [
+    {
+      "id": "ge-u1",
+      "code": "Unit I",
+      "questionCount": 25,
+      "title": {
+        "en": "Grammar",
+        "ta": "இலக்கணம்"
+      },
+      "items": [
+        {
+          "id": "GE-U1-01",
+          "title": {
+            "en": "Grammar and sentence structure",
+            "ta": "இலக்கணம் மற்றும் வாக்கிய அமைப்பு"
+          },
+          "officialSyllabus": true
+        }
+      ]
+    },
+    {
+      "id": "ge-u2",
+      "code": "Unit II",
+      "questionCount": 15,
+      "title": {
+        "en": "Vocabulary",
+        "ta": "சொல்லகராதி"
+      },
+      "items": [
+        {
+          "id": "GE-U2-01",
+          "title": {
+            "en": "Vocabulary and usage",
+            "ta": "சொல்லகராதி மற்றும் பயன்பாடு"
+          },
+          "officialSyllabus": true
+        }
+      ]
+    },
+    {
+      "id": "ge-u3",
+      "code": "Unit III",
+      "questionCount": 10,
+      "title": {
+        "en": "Writing Skills",
+        "ta": "எழுதும் திறன்"
+      },
+      "items": [
+        {
+          "id": "GE-U3-01",
+          "title": {
+            "en": "Writing and sentence organization",
+            "ta": "எழுத்துத் திறன் மற்றும் வாக்கிய ஒழுங்கு"
+          },
+          "officialSyllabus": true
+        }
+      ]
+    },
+    {
+      "id": "ge-u4",
+      "code": "Unit IV",
+      "questionCount": 10,
+      "title": {
+        "en": "Technical Terms",
+        "ta": "கலைச்சொற்கள்"
+      },
+      "items": [
+        {
+          "id": "GE-U4-01",
+          "title": {
+            "en": "Administrative and official terms",
+            "ta": "நிர்வாகம் மற்றும் அலுவலகக் கலைச்சொற்கள்"
+          },
+          "officialSyllabus": true
+        }
+      ]
+    },
+    {
+      "id": "ge-u5",
+      "code": "Unit V",
+      "questionCount": 20,
+      "title": {
+        "en": "Reading Comprehension",
+        "ta": "வாசித்தல் புரிதல்"
+      },
+      "items": [
+        {
+          "id": "GE-U5-01",
+          "title": {
+            "en": "Reading comprehension and inference",
+            "ta": "வாசித்தல் புரிதல் மற்றும் உய்த்தறிதல்"
+          },
+          "officialSyllabus": true
+        }
+      ]
+    },
+    {
+      "id": "ge-u6",
+      "code": "Unit VI",
+      "questionCount": 5,
+      "title": {
+        "en": "Translation (notification wording conflict)",
+        "ta": "மொழிபெயர்ப்பு (அறிவிப்பு உரை முரண்பாடு)"
+      },
+      "items": [
+        {
+          "id": "GE-U6-01",
+          "title": {
+            "en": "Translation topics listed in Annexure III",
+            "ta": "Annexure III-ல் பட்டியலிடப்பட்ட மொழிபெயர்ப்புத் தலைப்புகள்"
+          },
+          "officialSyllabus": true
+        }
+      ]
+    },
+    {
+      "id": "ge-u7",
+      "code": "Unit VII",
+      "questionCount": 15,
+      "title": {
+        "en": "Literary Works",
+        "ta": "இலக்கியப் படைப்புகள்"
+      },
+      "items": [
+        {
+          "id": "GE-U7-01",
+          "title": {
+            "en": "SSLC literary works",
+            "ta": "பத்தாம் வகுப்பு இலக்கியப் படைப்புகள்"
+          },
+          "officialSyllabus": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "orig-ge-001",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the noun in the sentence: “The librarian arranged the books.”",
+    "o": [
+      "arranged",
+      "the",
+      "librarian",
+      "books"
+    ],
+    "a": 2,
+    "exp": "Librarian and books name people or things; both are nouns."
+  },
+  {
+    "id": "orig-ge-002",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correct pronoun: “Meena and I finished the project. ___ presented it.”",
+    "o": [
+      "They",
+      "We",
+      "Us",
+      "Our"
+    ],
+    "a": 1,
+    "exp": "Meena and I is replaced by the subject pronoun we."
+  },
+  {
+    "id": "orig-ge-003",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the verb: “Birds migrate before winter.”",
+    "o": [
+      "Birds",
+      "migrate",
+      "before",
+      "winter"
+    ],
+    "a": 1,
+    "exp": "Migrate expresses the action."
+  },
+  {
+    "id": "orig-ge-004",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the adjective: “They crossed a narrow bridge.”",
+    "o": [
+      "They",
+      "crossed",
+      "narrow",
+      "bridge"
+    ],
+    "a": 2,
+    "exp": "Narrow describes the noun bridge."
+  },
+  {
+    "id": "orig-ge-005",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the adverb: “The child answered politely.”",
+    "o": [
+      "child",
+      "answered",
+      "politely",
+      "the"
+    ],
+    "a": 2,
+    "exp": "Politely describes how the child answered."
+  },
+  {
+    "id": "orig-ge-006",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correct article: “She is ___ honest officer.”",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "a": 1,
+    "exp": "Honest begins with a vowel sound, so an is used."
+  },
+  {
+    "id": "orig-ge-007",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correct preposition: “The meeting starts ___ 10 a.m.”",
+    "o": [
+      "at",
+      "in",
+      "on",
+      "by"
+    ],
+    "a": 0,
+    "exp": "Use at with a specific clock time."
+  },
+  {
+    "id": "orig-ge-008",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Complete the sentence: “They ___ in Madurai since 2020.”",
+    "o": [
+      "live",
+      "lived",
+      "have lived",
+      "are living"
+    ],
+    "a": 2,
+    "exp": "A continuing situation with since commonly takes the present perfect."
+  },
+  {
+    "id": "orig-ge-009",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correct verb: “Neither of the answers ___ correct.”",
+    "o": [
+      "are",
+      "is",
+      "were",
+      "have"
+    ],
+    "a": 1,
+    "exp": "Neither is treated as singular in this construction."
+  },
+  {
+    "id": "orig-ge-010",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correct question tag: “Ravi is ready, ___?”",
+    "o": [
+      "is he",
+      "isn’t he",
+      "does he",
+      "wasn’t he"
+    ],
+    "a": 1,
+    "exp": "A positive statement with is takes the negative tag isn’t he."
+  },
+  {
+    "id": "orig-ge-011",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "What type of sentence is “Please close the window.”?",
+    "o": [
+      "Interrogative",
+      "Imperative",
+      "Exclamatory",
+      "Declarative"
+    ],
+    "a": 1,
+    "exp": "It gives a request or instruction, so it is imperative."
+  },
+  {
+    "id": "orig-ge-012",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correct passive form of “Ravi wrote the letter.”",
+    "o": [
+      "The letter wrote Ravi.",
+      "The letter was written by Ravi.",
+      "Ravi was written by the letter.",
+      "The letter is writing Ravi."
+    ],
+    "a": 1,
+    "exp": "Simple past active becomes was/were + past participle in passive voice."
+  },
+  {
+    "id": "orig-ge-013",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the active form of “The match was won by our team.”",
+    "o": [
+      "Our team won the match.",
+      "The match won our team.",
+      "Our team was won by the match.",
+      "The match has won."
+    ],
+    "a": 0,
+    "exp": "The agent our team becomes the subject in active voice."
+  },
+  {
+    "id": "orig-ge-014",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correct reported speech: She said, “I am tired.”",
+    "o": [
+      "She said that I am tired.",
+      "She said that she was tired.",
+      "She says that she tired.",
+      "She told that she is tired."
+    ],
+    "a": 1,
+    "exp": "The pronoun changes to she and present am usually shifts to was."
+  },
+  {
+    "id": "orig-ge-015",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Complete the conditional: “If it rains, we ___ indoors.”",
+    "o": [
+      "stayed",
+      "will stay",
+      "would stayed",
+      "had stay"
+    ],
+    "a": 1,
+    "exp": "A first conditional uses present simple in the if-clause and will + verb in the result."
+  },
+  {
+    "id": "orig-ge-016",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Which is a simple sentence?",
+    "o": [
+      "Although he was tired, he worked.",
+      "He was tired, but he worked.",
+      "He worked despite his tiredness.",
+      "He worked because he was tired."
+    ],
+    "a": 2,
+    "exp": "This sentence has one independent clause and no dependent clause."
+  },
+  {
+    "id": "orig-ge-017",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the best conjunction: “She was tired, ___ she completed the work.”",
+    "o": [
+      "because",
+      "but",
+      "unless",
+      "so that"
+    ],
+    "a": 1,
+    "exp": "But expresses contrast between being tired and completing the work."
+  },
+  {
+    "id": "orig-ge-018",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the complex sentence.",
+    "o": [
+      "The bell rang and the students left.",
+      "The students left when the bell rang.",
+      "The bell rang.",
+      "The ringing bell startled us."
+    ],
+    "a": 1,
+    "exp": "When the bell rang is a dependent clause joined to an independent clause."
+  },
+  {
+    "id": "orig-ge-019",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the gerund: “Swimming is good exercise.”",
+    "o": [
+      "is",
+      "good",
+      "exercise",
+      "Swimming"
+    ],
+    "a": 3,
+    "exp": "Swimming functions as a noun and is the subject of the sentence."
+  },
+  {
+    "id": "orig-ge-020",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Complete the sentence: “She hopes ___ a doctor.”",
+    "o": [
+      "becoming",
+      "to become",
+      "became",
+      "become"
+    ],
+    "a": 1,
+    "exp": "Hope is followed by the infinitive to become."
+  },
+  {
+    "id": "orig-ge-021",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correct participle: “The ___ glass was removed carefully.”",
+    "o": [
+      "break",
+      "breaking",
+      "broken",
+      "breaks"
+    ],
+    "a": 2,
+    "exp": "Broken is the past participle used as an adjective."
+  },
+  {
+    "id": "orig-ge-022",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the superlative form of “tall”.",
+    "o": [
+      "taller",
+      "more tall",
+      "tallest",
+      "most taller"
+    ],
+    "a": 2,
+    "exp": "The regular superlative of tall is tallest."
+  },
+  {
+    "id": "orig-ge-023",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correctly punctuated sentence.",
+    "o": [
+      "The teachers room is upstairs.",
+      "The teacher’s room is upstairs.",
+      "The teachers’ room is upstairs.",
+      "The teachers room’s is upstairs."
+    ],
+    "a": 1,
+    "exp": "The room belongs to one teacher, so the singular possessive teacher’s is used."
+  },
+  {
+    "id": "orig-ge-024",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the negative form of “She always arrives early.”",
+    "o": [
+      "She never arrives early.",
+      "She does not always arrive early.",
+      "She is not arrives early.",
+      "She always does not arrives early."
+    ],
+    "a": 1,
+    "exp": "Does not always is the correct negative construction and preserves the meaning."
+  },
+  {
+    "id": "orig-ge-025",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u1",
+    "topicId": "GE-U1-01",
+    "q": "Choose the correct question tag: “They have finished, ___?”",
+    "o": [
+      "haven’t they",
+      "don’t they",
+      "didn’t they",
+      "aren’t they"
+    ],
+    "a": 0,
+    "exp": "The auxiliary have is repeated in the negative tag haven’t they."
+  },
+  {
+    "id": "orig-ge-026",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Choose a synonym for “rapid”.",
+    "o": [
+      "swift",
+      "dull",
+      "weak",
+      "late"
+    ],
+    "a": 0,
+    "exp": "Rapid and swift both mean fast."
+  },
+  {
+    "id": "orig-ge-027",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Choose the antonym of “scarce”.",
+    "o": [
+      "rare",
+      "limited",
+      "plentiful",
+      "small"
+    ],
+    "a": 2,
+    "exp": "Plentiful means available in a large amount; it is the opposite of scarce."
+  },
+  {
+    "id": "orig-ge-028",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Choose the homophone of “sea”.",
+    "o": [
+      "say",
+      "see",
+      "saw",
+      "she"
+    ],
+    "a": 1,
+    "exp": "Sea and see have the same pronunciation but different meanings and spellings."
+  },
+  {
+    "id": "orig-ge-029",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Choose the correctly spelled word.",
+    "o": [
+      "seperate",
+      "separate",
+      "seperrate",
+      "separrate"
+    ],
+    "a": 1,
+    "exp": "Separate is the correct spelling."
+  },
+  {
+    "id": "orig-ge-030",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "What does the idiom “once in a blue moon” mean?",
+    "o": [
+      "Very often",
+      "Very rarely",
+      "At midnight",
+      "All at once"
+    ],
+    "a": 1,
+    "exp": "It means something happens very rarely."
+  },
+  {
+    "id": "orig-ge-031",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "What does the phrasal verb “give up” mean?",
+    "o": [
+      "Distribute",
+      "Surrender or stop trying",
+      "Return something",
+      "Begin again"
+    ],
+    "a": 1,
+    "exp": "Give up means to stop trying or surrender."
+  },
+  {
+    "id": "orig-ge-032",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Choose the correct collocation.",
+    "o": [
+      "strong rain",
+      "heavy rain",
+      "large rain",
+      "hardly rain"
+    ],
+    "a": 1,
+    "exp": "Heavy rain is the standard collocation."
+  },
+  {
+    "id": "orig-ge-033",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "A person who speaks many languages is a ___.",
+    "o": [
+      "polyglot",
+      "monologue",
+      "bilingualism",
+      "linguistful"
+    ],
+    "a": 0,
+    "exp": "Polyglot means a person who knows or uses several languages."
+  },
+  {
+    "id": "orig-ge-034",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Choose the correct opposite of the prefix “legal”.",
+    "o": [
+      "unlegal",
+      "illegal",
+      "dislegal",
+      "mislegal"
+    ],
+    "a": 1,
+    "exp": "The prefix il- forms the standard opposite illegal."
+  },
+  {
+    "id": "orig-ge-035",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Choose the noun formed from “happy”.",
+    "o": [
+      "happily",
+      "happiness",
+      "happier",
+      "unhappy"
+    ],
+    "a": 1,
+    "exp": "Happiness is the noun form."
+  },
+  {
+    "id": "orig-ge-036",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Which is a compound word?",
+    "o": [
+      "quickly",
+      "toothpaste",
+      "bright",
+      "running"
+    ],
+    "a": 1,
+    "exp": "Toothpaste combines tooth and paste to form a compound word."
+  },
+  {
+    "id": "orig-ge-037",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Which American English word commonly corresponds to British “lift”?",
+    "o": [
+      "elevator",
+      "boot",
+      "flat",
+      "torch"
+    ],
+    "a": 0,
+    "exp": "Elevator is the common American English equivalent of lift."
+  },
+  {
+    "id": "orig-ge-038",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Choose the correct plural of “sheep”.",
+    "o": [
+      "sheeps",
+      "sheep",
+      "sheepes",
+      "sheep’s"
+    ],
+    "a": 1,
+    "exp": "Sheep has the same singular and plural form."
+  },
+  {
+    "id": "orig-ge-039",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "Choose the antonym of “ancient”.",
+    "o": [
+      "old",
+      "historic",
+      "modern",
+      "former"
+    ],
+    "a": 2,
+    "exp": "Modern is the opposite of ancient."
+  },
+  {
+    "id": "orig-ge-040",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u2",
+    "topicId": "GE-U2-01",
+    "q": "What does “reluctant” mean?",
+    "o": [
+      "Unwilling or hesitant",
+      "Very cheerful",
+      "Extremely quick",
+      "Completely certain"
+    ],
+    "a": 0,
+    "exp": "Reluctant means unwilling or hesitant to do something."
+  },
+  {
+    "id": "orig-ge-041",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Choose the best opening for a formal letter to an officer whose name is unknown.",
+    "o": [
+      "Hey there,",
+      "Dear Sir/Madam,",
+      "Hi friend,",
+      "My dear buddy,"
+    ],
+    "a": 1,
+    "exp": "Dear Sir/Madam is a conventional formal salutation when the recipient’s name is unknown."
+  },
+  {
+    "id": "orig-ge-042",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Choose a suitable formal closing when addressing an officer by name.",
+    "o": [
+      "Yours sincerely,",
+      "See you,",
+      "Cheers mate,",
+      "Lots of love,"
+    ],
+    "a": 0,
+    "exp": "Yours sincerely is a suitable formal closing when the recipient is named."
+  },
+  {
+    "id": "orig-ge-043",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Arrange the steps logically: (1) Submit the form. (2) Fill in your details. (3) Attach the required proof.",
+    "o": [
+      "1, 2, 3",
+      "2, 3, 1",
+      "3, 1, 2",
+      "2, 1, 3"
+    ],
+    "a": 1,
+    "exp": "First fill in the form, attach proof, and then submit it."
+  },
+  {
+    "id": "orig-ge-044",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Choose the polite query asking about an interview date.",
+    "o": [
+      "Tell me interview date now.",
+      "Could you please confirm the interview date?",
+      "You must give date.",
+      "Why no date?"
+    ],
+    "a": 1,
+    "exp": "Could you please… is a clear and polite request for information."
+  },
+  {
+    "id": "orig-ge-045",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Notice: “The science lab will remain closed on Friday for repairs.” What can be inferred?",
+    "o": [
+      "The lab will be unavailable on Friday.",
+      "All classes are cancelled.",
+      "Repairs finish on Thursday.",
+      "The library is closed too."
+    ],
+    "a": 0,
+    "exp": "The notice directly says the lab is closed on Friday; it says nothing about other facilities."
+  },
+  {
+    "id": "orig-ge-046",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Complete the sentence: “___ the road was wet, the bus arrived safely.”",
+    "o": [
+      "Although",
+      "Because of",
+      "Unless",
+      "Despite of"
+    ],
+    "a": 0,
+    "exp": "Although introduces a contrasting dependent clause."
+  },
+  {
+    "id": "orig-ge-047",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Choose the best substitute for “at this point in time”.",
+    "o": [
+      "now",
+      "never",
+      "later",
+      "before"
+    ],
+    "a": 0,
+    "exp": "Now is the concise equivalent."
+  },
+  {
+    "id": "orig-ge-048",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Choose the correct sentence order: (1) Finally, the report was submitted. (2) The team collected the data. (3) They analysed the results.",
+    "o": [
+      "2, 3, 1",
+      "1, 2, 3",
+      "3, 1, 2",
+      "2, 1, 3"
+    ],
+    "a": 0,
+    "exp": "Data is collected, results are analysed, and then the report is submitted."
+  },
+  {
+    "id": "orig-ge-049",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Choose the best subject line for a letter requesting a bus pass.",
+    "o": [
+      "Hello",
+      "Request for Student Bus Pass",
+      "Important things",
+      "How are you"
+    ],
+    "a": 1,
+    "exp": "A subject line should state the purpose briefly and specifically."
+  },
+  {
+    "id": "orig-ge-050",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u3",
+    "topicId": "GE-U3-01",
+    "q": "Choose the sentence that makes a clear query.",
+    "o": [
+      "I want the information.",
+      "Please tell everything.",
+      "Could you let me know which documents are required?",
+      "Documents are there."
+    ],
+    "a": 2,
+    "exp": "The question clearly requests the specific information needed."
+  },
+  {
+    "id": "orig-ge-051",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "What does an agenda contain?",
+    "o": [
+      "Items planned for a meeting",
+      "A record of completed decisions",
+      "A list of postal addresses",
+      "A personal diary"
+    ],
+    "a": 0,
+    "exp": "An agenda lists matters to be considered at a meeting."
+  },
+  {
+    "id": "orig-ge-052",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "What are minutes?",
+    "o": [
+      "A meeting schedule",
+      "An official record of a meeting and its decisions",
+      "A short story",
+      "A list of guests"
+    ],
+    "a": 1,
+    "exp": "Minutes record discussions, decisions and actions from a meeting."
+  },
+  {
+    "id": "orig-ge-053",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "What is a memorandum commonly used for?",
+    "o": [
+      "Internal official communication",
+      "A wedding invitation",
+      "A newspaper report",
+      "A personal greeting card"
+    ],
+    "a": 0,
+    "exp": "A memorandum communicates information within an organization."
+  },
+  {
+    "id": "orig-ge-054",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "A circular is usually sent to ___.",
+    "o": [
+      "one private friend",
+      "many recipients with the same information",
+      "a court only",
+      "the writer alone"
+    ],
+    "a": 1,
+    "exp": "A circular distributes the same information to a group."
+  },
+  {
+    "id": "orig-ge-055",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "What is an enclosure in an official letter?",
+    "o": [
+      "A document sent with the letter",
+      "The letter’s subject line",
+      "A meeting agenda",
+      "The sender’s signature"
+    ],
+    "a": 0,
+    "exp": "An enclosure is an additional document included with a letter."
+  },
+  {
+    "id": "orig-ge-056",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "Which label should be used for sensitive information that must be restricted?",
+    "o": [
+      "PUBLIC",
+      "CONFIDENTIAL",
+      "DRAFT ONLY",
+      "ADVERTISEMENT"
+    ],
+    "a": 1,
+    "exp": "Confidential marks information intended only for authorized readers."
+  },
+  {
+    "id": "orig-ge-057",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "What is the purpose of an acknowledgement?",
+    "o": [
+      "To confirm receipt",
+      "To cancel a meeting",
+      "To list future topics",
+      "To request leave"
+    ],
+    "a": 0,
+    "exp": "An acknowledgement confirms that a message or document was received."
+  },
+  {
+    "id": "orig-ge-058",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "What does “dispatch” mean in office communication?",
+    "o": [
+      "Sending an official item or message",
+      "Receiving a visitor",
+      "Editing a report",
+      "Holding a meeting"
+    ],
+    "a": 0,
+    "exp": "Dispatch is the sending of official correspondence or goods."
+  },
+  {
+    "id": "orig-ge-059",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "What is an office order?",
+    "o": [
+      "A formal instruction issued within an office",
+      "A private shopping list",
+      "A newspaper editorial",
+      "An informal conversation"
+    ],
+    "a": 0,
+    "exp": "An office order formally communicates an administrative decision or instruction."
+  },
+  {
+    "id": "orig-ge-060",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u4",
+    "topicId": "GE-U4-01",
+    "q": "Which information belongs in the subject line of a letter?",
+    "o": [
+      "The main purpose of the letter",
+      "The writer’s full life story",
+      "Every attachment in detail",
+      "A greeting to the recipient"
+    ],
+    "a": 0,
+    "exp": "A subject line briefly states what the letter concerns."
+  },
+  {
+    "id": "orig-ge-061",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "On which day is the library closed?",
+    "o": [
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+    ],
+    "a": 2,
+    "exp": "The passage states that the library is closed on Sundays.",
+    "passage": "The town library opens from 8 a.m. to 6 p.m. on weekdays and from 9 a.m. to 1 p.m. on Saturdays. It is closed on Sundays. Members may borrow two books for fourteen days. A fine is charged for books returned late. The reading room is open to all visitors, but borrowing requires a library card."
+  },
+  {
+    "id": "orig-ge-062",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "How many books may a member borrow at one time?",
+    "o": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "a": 1,
+    "exp": "Members may borrow two books.",
+    "passage": "The town library opens from 8 a.m. to 6 p.m. on weekdays and from 9 a.m. to 1 p.m. on Saturdays. It is closed on Sundays. Members may borrow two books for fourteen days. A fine is charged for books returned late. The reading room is open to all visitors, but borrowing requires a library card."
+  },
+  {
+    "id": "orig-ge-063",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "For how long may books be borrowed?",
+    "o": [
+      "Seven days",
+      "Ten days",
+      "Fourteen days",
+      "One month"
+    ],
+    "a": 2,
+    "exp": "The borrowing period is fourteen days.",
+    "passage": "The town library opens from 8 a.m. to 6 p.m. on weekdays and from 9 a.m. to 1 p.m. on Saturdays. It is closed on Sundays. Members may borrow two books for fourteen days. A fine is charged for books returned late. The reading room is open to all visitors, but borrowing requires a library card."
+  },
+  {
+    "id": "orig-ge-064",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "Who may use the reading room?",
+    "o": [
+      "Only card holders",
+      "All visitors",
+      "Only staff",
+      "Children only"
+    ],
+    "a": 1,
+    "exp": "The passage says the reading room is open to all visitors.",
+    "passage": "The town library opens from 8 a.m. to 6 p.m. on weekdays and from 9 a.m. to 1 p.m. on Saturdays. It is closed on Sundays. Members may borrow two books for fourteen days. A fine is charged for books returned late. The reading room is open to all visitors, but borrowing requires a library card."
+  },
+  {
+    "id": "orig-ge-065",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "What is required to borrow a book?",
+    "o": [
+      "A library card",
+      "A school certificate",
+      "A fee in advance",
+      "A written examination"
+    ],
+    "a": 0,
+    "exp": "Borrowing requires a library card.",
+    "passage": "The town library opens from 8 a.m. to 6 p.m. on weekdays and from 9 a.m. to 1 p.m. on Saturdays. It is closed on Sundays. Members may borrow two books for fourteen days. A fine is charged for books returned late. The reading room is open to all visitors, but borrowing requires a library card."
+  },
+  {
+    "id": "orig-ge-066",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "Where does the collected rainwater come from?",
+    "o": [
+      "A nearby river",
+      "The school roof",
+      "A public well",
+      "The garden pond"
+    ],
+    "a": 1,
+    "exp": "Rainwater is collected from the roof.",
+    "passage": "Students at Green Valley School started collecting rainwater from the roof in June. Gutters carry the water into a covered tank. The school uses the stored water for its garden and for cleaning outdoor areas. Teachers test the tank regularly and remind students not to drink this water. The project reduced the amount of treated water used at school."
+  },
+  {
+    "id": "orig-ge-067",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "What carries rainwater into the tank?",
+    "o": [
+      "Pipes from the street",
+      "Gutters",
+      "Buckets from classrooms",
+      "A garden hose"
+    ],
+    "a": 1,
+    "exp": "Gutters lead the water into the covered tank.",
+    "passage": "Students at Green Valley School started collecting rainwater from the roof in June. Gutters carry the water into a covered tank. The school uses the stored water for its garden and for cleaning outdoor areas. Teachers test the tank regularly and remind students not to drink this water. The project reduced the amount of treated water used at school."
+  },
+  {
+    "id": "orig-ge-068",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "Which use is mentioned in the passage?",
+    "o": [
+      "Cooking meals",
+      "Drinking",
+      "Watering the garden",
+      "Filling a swimming pool"
+    ],
+    "a": 2,
+    "exp": "The school uses stored rainwater for its garden.",
+    "passage": "Students at Green Valley School started collecting rainwater from the roof in June. Gutters carry the water into a covered tank. The school uses the stored water for its garden and for cleaning outdoor areas. Teachers test the tank regularly and remind students not to drink this water. The project reduced the amount of treated water used at school."
+  },
+  {
+    "id": "orig-ge-069",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "Why do teachers test the tank regularly?",
+    "o": [
+      "To check the stored water",
+      "To measure the roof",
+      "To count students",
+      "To clean the gutters"
+    ],
+    "a": 0,
+    "exp": "Regular testing helps monitor the tank water.",
+    "passage": "Students at Green Valley School started collecting rainwater from the roof in June. Gutters carry the water into a covered tank. The school uses the stored water for its garden and for cleaning outdoor areas. Teachers test the tank regularly and remind students not to drink this water. The project reduced the amount of treated water used at school."
+  },
+  {
+    "id": "orig-ge-070",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "What was one result of the project?",
+    "o": [
+      "More treated water was used.",
+      "Less treated water was used.",
+      "The garden was removed.",
+      "The school stopped cleaning."
+    ],
+    "a": 1,
+    "exp": "The passage says the project reduced treated-water use.",
+    "passage": "Students at Green Valley School started collecting rainwater from the roof in June. Gutters carry the water into a covered tank. The school uses the stored water for its garden and for cleaning outdoor areas. Teachers test the tank regularly and remind students not to drink this water. The project reduced the amount of treated water used at school."
+  },
+  {
+    "id": "orig-ge-071",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "Where is the garden?",
+    "o": [
+      "In front of the library",
+      "Behind the classroom",
+      "Beside the road",
+      "On the roof"
+    ],
+    "a": 1,
+    "exp": "The students created it behind their classroom.",
+    "passage": "A group of students created a small garden behind their classroom. They chose native plants because these need less water and support local insects. Each student takes turns watering the plants. The science teacher records which plants attract butterflies. By the end of the term, the students plan to share seeds with nearby schools."
+  },
+  {
+    "id": "orig-ge-072",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "Why did they choose native plants?",
+    "o": [
+      "They need less water and support local insects.",
+      "They grow only indoors.",
+      "They never need sunlight.",
+      "They attract no insects."
+    ],
+    "a": 0,
+    "exp": "Both reasons are given in the passage.",
+    "passage": "A group of students created a small garden behind their classroom. They chose native plants because these need less water and support local insects. Each student takes turns watering the plants. The science teacher records which plants attract butterflies. By the end of the term, the students plan to share seeds with nearby schools."
+  },
+  {
+    "id": "orig-ge-073",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "Who records which plants attract butterflies?",
+    "o": [
+      "The head teacher",
+      "The science teacher",
+      "The librarian",
+      "A gardener from town"
+    ],
+    "a": 1,
+    "exp": "The science teacher keeps that record.",
+    "passage": "A group of students created a small garden behind their classroom. They chose native plants because these need less water and support local insects. Each student takes turns watering the plants. The science teacher records which plants attract butterflies. By the end of the term, the students plan to share seeds with nearby schools."
+  },
+  {
+    "id": "orig-ge-074",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "How is watering organized?",
+    "o": [
+      "One student waters every day alone.",
+      "Students take turns.",
+      "No one waters the plants.",
+      "A nearby school does it."
+    ],
+    "a": 1,
+    "exp": "Each student takes a turn watering the plants.",
+    "passage": "A group of students created a small garden behind their classroom. They chose native plants because these need less water and support local insects. Each student takes turns watering the plants. The science teacher records which plants attract butterflies. By the end of the term, the students plan to share seeds with nearby schools."
+  },
+  {
+    "id": "orig-ge-075",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "What do students plan to share?",
+    "o": [
+      "Tools",
+      "Butterflies",
+      "Seeds",
+      "Books"
+    ],
+    "a": 2,
+    "exp": "They plan to share seeds with nearby schools.",
+    "passage": "A group of students created a small garden behind their classroom. They chose native plants because these need less water and support local insects. Each student takes turns watering the plants. The science teacher records which plants attract butterflies. By the end of the term, the students plan to share seeds with nearby schools."
+  },
+  {
+    "id": "orig-ge-076",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "Which places does the new route connect?",
+    "o": [
+      "Three villages and the health centre",
+      "Two towns and an airport",
+      "The market and a railway station",
+      "Four schools and a library"
+    ],
+    "a": 0,
+    "exp": "The route connects three villages to the health centre.",
+    "passage": "The district bus service introduced a route connecting three villages to the health centre. The first bus leaves the market at 7:30 a.m. and reaches the centre before 9 a.m. A return bus departs at 1 p.m. on weekdays. The service was planned after residents reported difficulty travelling for appointments. Passengers are advised to check the printed timetable during public holidays."
+  },
+  {
+    "id": "orig-ge-077",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "When does the first bus leave the market?",
+    "o": [
+      "6:30 a.m.",
+      "7:30 a.m.",
+      "8:30 a.m.",
+      "9:00 a.m."
+    ],
+    "a": 1,
+    "exp": "The first bus leaves at 7:30 a.m.",
+    "passage": "The district bus service introduced a route connecting three villages to the health centre. The first bus leaves the market at 7:30 a.m. and reaches the centre before 9 a.m. A return bus departs at 1 p.m. on weekdays. The service was planned after residents reported difficulty travelling for appointments. Passengers are advised to check the printed timetable during public holidays."
+  },
+  {
+    "id": "orig-ge-078",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "When does the return bus depart on weekdays?",
+    "o": [
+      "11 a.m.",
+      "Noon",
+      "1 p.m.",
+      "3 p.m."
+    ],
+    "a": 2,
+    "exp": "The return bus departs at 1 p.m.",
+    "passage": "The district bus service introduced a route connecting three villages to the health centre. The first bus leaves the market at 7:30 a.m. and reaches the centre before 9 a.m. A return bus departs at 1 p.m. on weekdays. The service was planned after residents reported difficulty travelling for appointments. Passengers are advised to check the printed timetable during public holidays."
+  },
+  {
+    "id": "orig-ge-079",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "Why was the service planned?",
+    "o": [
+      "Residents had trouble travelling for appointments.",
+      "The market was closing.",
+      "The health centre moved away.",
+      "The villages requested a new school."
+    ],
+    "a": 0,
+    "exp": "Residents reported difficulty reaching appointments.",
+    "passage": "The district bus service introduced a route connecting three villages to the health centre. The first bus leaves the market at 7:30 a.m. and reaches the centre before 9 a.m. A return bus departs at 1 p.m. on weekdays. The service was planned after residents reported difficulty travelling for appointments. Passengers are advised to check the printed timetable during public holidays."
+  },
+  {
+    "id": "orig-ge-080",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u5",
+    "topicId": "GE-U5-01",
+    "q": "What should passengers check on public holidays?",
+    "o": [
+      "A school notice",
+      "The printed timetable",
+      "The health report",
+      "The village map"
+    ],
+    "a": 1,
+    "exp": "They are advised to check the printed timetable.",
+    "passage": "The district bus service introduced a route connecting three villages to the health centre. The first bus leaves the market at 7:30 a.m. and reaches the centre before 9 a.m. A return bus departs at 1 p.m. on weekdays. The service was planned after residents reported difficulty travelling for appointments. Passengers are advised to check the printed timetable during public holidays."
+  },
+  {
+    "id": "orig-ge-081",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u6",
+    "topicId": "GE-U6-01",
+    "q": "Choose the closest English meaning of “விடாமுயற்சி”.",
+    "o": [
+      "Perseverance",
+      "Confusion",
+      "Permission",
+      "Silence"
+    ],
+    "a": 0,
+    "exp": "விடாமுயற்சி means perseverance or continued effort."
+  },
+  {
+    "id": "orig-ge-082",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u6",
+    "topicId": "GE-U6-01",
+    "q": "Choose the closest English meaning of “பொறுமை”.",
+    "o": [
+      "Patience",
+      "Poverty",
+      "Pride",
+      "Speed"
+    ],
+    "a": 0,
+    "exp": "பொறுமை means patience."
+  },
+  {
+    "id": "orig-ge-083",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u6",
+    "topicId": "GE-U6-01",
+    "q": "Choose the closest English meaning of “அறிவுரை”.",
+    "o": [
+      "Advice",
+      "Invitation",
+      "Argument",
+      "Announcement"
+    ],
+    "a": 0,
+    "exp": "அறிவுரை means advice or counsel."
+  },
+  {
+    "id": "orig-ge-084",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u6",
+    "topicId": "GE-U6-01",
+    "q": "Choose the closest English meaning of “சுற்றுச்சூழல்”.",
+    "o": [
+      "Environment",
+      "Equipment",
+      "Entertainment",
+      "Agreement"
+    ],
+    "a": 0,
+    "exp": "சுற்றுச்சூழல் means environment."
+  },
+  {
+    "id": "orig-ge-085",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u6",
+    "topicId": "GE-U6-01",
+    "q": "Choose the closest English meaning of “நலன்”.",
+    "o": [
+      "Welfare",
+      "Weather",
+      "Weight",
+      "Warning"
+    ],
+    "a": 0,
+    "exp": "நலன் means welfare or well-being."
+  },
+  {
+    "id": "orig-ge-086",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Who wrote “The Crocodile” listed in the syllabus?",
+    "o": [
+      "Lewis Carroll",
+      "Robert Frost",
+      "William Blake",
+      "John Masefield"
+    ],
+    "a": 0,
+    "exp": "The official list attributes The Crocodile to Lewis Carroll."
+  },
+  {
+    "id": "orig-ge-087",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Who wrote “A Poison Tree”?",
+    "o": [
+      "William Blake",
+      "Lewis Carroll",
+      "Walter de la Mare",
+      "Robert Louis Stevenson"
+    ],
+    "a": 0,
+    "exp": "A Poison Tree is listed under William Blake."
+  },
+  {
+    "id": "orig-ge-088",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Who wrote “Stopping by Woods on a Snowy Evening”?",
+    "o": [
+      "Robert Frost",
+      "Edgar Albert Guest",
+      "Sarojini Naidu",
+      "Rudyard Kipling"
+    ],
+    "a": 0,
+    "exp": "The poem is by Robert Frost."
+  },
+  {
+    "id": "orig-ge-089",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Who wrote “Wandering Singers”?",
+    "o": [
+      "Sarojini Naidu",
+      "Jane Taylor",
+      "Emily Dickinson",
+      "Mary Howitt"
+    ],
+    "a": 0,
+    "exp": "The syllabus lists Sarojini Naidu as its author."
+  },
+  {
+    "id": "orig-ge-090",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "“Sea Fever” is by which poet?",
+    "o": [
+      "John Masefield",
+      "William Blake",
+      "Lewis Carroll",
+      "Norman Littleford"
+    ],
+    "a": 0,
+    "exp": "Sea Fever is listed under John Masefield."
+  },
+  {
+    "id": "orig-ge-091",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Which device compares two things using “like” or “as”?",
+    "o": [
+      "Simile",
+      "Metaphor",
+      "Irony",
+      "Alliteration"
+    ],
+    "a": 0,
+    "exp": "A simile makes an explicit comparison using like or as."
+  },
+  {
+    "id": "orig-ge-092",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Which device gives human qualities to a non-human thing?",
+    "o": [
+      "Personification",
+      "Hyperbole",
+      "Alliteration",
+      "Pun"
+    ],
+    "a": 0,
+    "exp": "Personification attributes human qualities or actions to non-human things."
+  },
+  {
+    "id": "orig-ge-093",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Who wrote “From a Railway Carriage”?",
+    "o": [
+      "Robert Louis Stevenson",
+      "Rudyard Kipling",
+      "William Makepeace Thackeray",
+      "Lewis Carroll"
+    ],
+    "a": 0,
+    "exp": "The official list attributes the poem to Robert Louis Stevenson."
+  },
+  {
+    "id": "orig-ge-094",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Who wrote “The Listeners”?",
+    "o": [
+      "Walter de la Mare",
+      "John Masefield",
+      "Robert Frost",
+      "William Blake"
+    ],
+    "a": 0,
+    "exp": "The Listeners is listed under Walter de la Mare."
+  },
+  {
+    "id": "orig-ge-095",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Who wrote “Teamwork”?",
+    "o": [
+      "Edgar Albert Guest",
+      "Jane Taylor",
+      "Sarojini Naidu",
+      "Ilan Shamir"
+    ],
+    "a": 0,
+    "exp": "The syllabus lists Edgar Albert Guest as the author."
+  },
+  {
+    "id": "orig-ge-096",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "“The Last Lesson” is by which author?",
+    "o": [
+      "Alphonse Daudet",
+      "Satyajit Ray",
+      "Ruskin Bond",
+      "Munshi Premchand"
+    ],
+    "a": 0,
+    "exp": "The prose list attributes The Last Lesson to Alphonse Daudet."
+  },
+  {
+    "id": "orig-ge-097",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Who wrote “The Nose Jewel”?",
+    "o": [
+      "C. Rajagopalachari",
+      "R. K. Narayan",
+      "Satyajit Ray",
+      "Jim Corbett"
+    ],
+    "a": 0,
+    "exp": "The official list names C. Rajagopalachari for The Nose Jewel."
+  },
+  {
+    "id": "orig-ge-098",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Who wrote “The Attic”?",
+    "o": [
+      "Satyajit Ray",
+      "Ruskin Bond",
+      "James Thurber",
+      "Mark Twain"
+    ],
+    "a": 0,
+    "exp": "The Attic is listed under Satyajit Ray."
+  },
+  {
+    "id": "orig-ge-099",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "Which term means an obvious exaggeration for effect?",
+    "o": [
+      "Hyperbole",
+      "Simile",
+      "Metaphor",
+      "Onomatopoeia"
+    ],
+    "a": 0,
+    "exp": "Hyperbole is deliberate exaggeration for emphasis or effect."
+  },
+  {
+    "id": "orig-ge-100",
+    "kind": "original-practice",
+    "subjectId": "GENERAL_ENGLISH",
+    "unitId": "ge-u7",
+    "topicId": "GE-U7-01",
+    "q": "“Eidgah” is written by whom?",
+    "o": [
+      "Munshi Premchand",
+      "Jim Corbett",
+      "C. V. Raman",
+      "Jawaharlal Nehru"
+    ],
+    "a": 0,
+    "exp": "The syllabus lists Munshi Premchand as the author of Eidgah."
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "TNPSC Group 4 Prep",
+  "short_name": "Group 4 Prep",
+  "description": "TNPSC Group 4 தேர்வுக்கான தினசரிப் படிப்பு, பாடக் குறிப்புகள் மற்றும் 200 வினா மாதிரித் தேர்வு PWA செயலி",
+  "lang": "ta",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f2f5f9",
+  "theme_color": "#10243b",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ta">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="description"
+        content="TNPSC Group 4 தேர்வுக்கான தினசரி படிப்பு, பாடக் குறிப்புகள், பயிற்சி வினாக்கள் மற்றும் 200 வினா மாதிரித் தேர்வு PWA செயலி.">
+    <meta name="theme-color" content="#10243b">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="manifest" href="manifest.json?v=11">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <title>TNPSC Group 4 Prep · தினசரி படிப்பு & மாதிரித் தேர்வு</title>
+    <link rel="stylesheet" href="styles.css?v=11">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" aria-label="முதன்மைப் பட்டி">
+            <a class="brand" href="#home" data-nav="home">
+                <span class="brand-mark" aria-hidden="true">📘</span>
+                <span class="brand-copy">
+                    <strong>TNPSC PREP</strong>
+                    <small>GROUP IV · CCSE-IV</small>
+                </span>
+            </a>
+
+            <div class="nav-label" data-i18n="navTitle">பகுதிகள்</div>
+            <nav class="nav-list">
+                <button class="nav-item active" data-nav="home"><span class="nav-icon">🏠</span><span
+                        data-i18n="navHome">முகப்பு</span></button>
+                <button class="nav-item" data-nav="study"><span class="nav-icon">📖</span><span
+                        data-i18n="navStudy">பாடம் படி</span></button>
+                <button class="nav-item" data-nav="test"><span class="nav-icon">📝</span><span
+                        data-i18n="navTest">தேர்வு மையம்</span></button>
+                <button class="nav-item" data-nav="planner"><span class="nav-icon">📊</span><span
+                        data-i18n="navPlanner">திட்டம் & ஆய்வு</span></button>
+                <button class="nav-item" data-nav="info"><span class="nav-icon">📋</span><span
+                        data-i18n="navInfo">தேர்வு விவரம்</span></button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="streak-mini" id="sidebarStreak">
+                    <span class="streak-flame" aria-hidden="true">🔥</span>
+                    <div>
+                        <strong id="streakCountSide">0 நாள் தொடர்ச்சி</strong>
+                        <small id="todayGoalSide">இன்றைய இலக்கு: படிக்கவும்</small>
+                    </div>
+                </div>
+                <div class="sidebar-user">
+                    <span class="avatar" aria-hidden="true">G4</span>
+                    <div>
+                        <strong data-i18n="guestMode">உள்ளூர் பயிற்சியாளர்</strong>
+                        <small id="offlineBadgeSide">ஆஃப்லைன் தயார்</small>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <div class="main-wrap">
+            <header class="topbar">
+                <div class="mobile-brand">
+                    <span class="brand-mark" aria-hidden="true">📘</span>
+                    <strong>TNPSC Group 4</strong>
+                </div>
+                <div class="breadcrumb" id="topbarBreadcrumb">முகப்பு</div>
+                <div class="top-actions">
+                    <span class="pill-status" id="netStatus" title="இணைய நிலை">● தயார்</span>
+                    <button class="icon-btn" id="installBtn" hidden title="App-ஐ நிறுவு" aria-label="App-ஐ நிறுவு">⬇
+                        <span class="hide-sm">நிறுவு</span></button>
+                    <button class="icon-btn" id="langBtn" title="மொழி: தமிழ் / English"
+                        aria-label="Switch syllabus title language">TA/EN</button>
+                    <button class="icon-btn" id="themeBtn" title="இருள் / ஒளி தோற்றம்"
+                        aria-label="தோற்றத்தை மாற்று">◐</button>
+                </div>
+            </header>
+
+            <div class="update-banner" id="updateBanner" hidden>
+                <span>புதிய பதிப்பு தயாராக உள்ளது. புதுப்பிக்கவா?</span>
+                <button class="btn btn-sm btn-primary" id="reloadAppBtn">புதுப்பி</button>
+            </div>
+
+            <main class="main-content" id="appMain" tabindex="-1">
+                <div class="loading-box" id="loadingBox">
+                    <div class="spinner" aria-hidden="true"></div>
+                    <p>பாடத்திட்டம் மற்றும் வினாத் தொகுப்பு ஏற்றப்படுகிறது…</p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <nav class="mobile-nav" aria-label="மொபைல் வழிசெலுத்தல்">
+        <button class="mobile-nav-item active" data-nav="home"><span>🏠</span><small
+                data-i18n="navHome">முகப்பு</small></button>
+        <button class="mobile-nav-item" data-nav="study"><span>📖</span><small
+                data-i18n="navStudy">படிப்பு</small></button>
+        <button class="mobile-nav-item" data-nav="test"><span>📝</span><small
+                data-i18n="navTest">தேர்வு</small></button>
+        <button class="mobile-nav-item" data-nav="planner"><span>📊</span><small
+                data-i18n="navPlanner">திட்டம்</small></button>
+        <button class="mobile-nav-item" data-nav="info"><span>📋</span><small
+                data-i18n="navInfo">விவரம்</small></button>
+    </nav>
+
+    <div class="modal-backdrop" id="lessonModal" hidden role="dialog" aria-modal="true"
+        aria-labelledby="lessonModalTitle">
+        <div class="modal-card" id="lessonModalCard"></div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="src/app.js?v=11"></script>
+</body>
+
+</html>

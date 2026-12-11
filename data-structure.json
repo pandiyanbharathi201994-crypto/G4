@@ -1,0 +1,291 @@
+{
+    "$schema":  "https://json-schema.org/draft/2020-12/schema",
+    "$id":  "https://tnpsc-prep.local/schemas/content-v1.json",
+    "title":  "TNPSC Prep planning data envelope",
+    "type":  "object",
+    "required":  [
+                     "schemaVersion",
+                     "exam",
+                     "subjects",
+                     "questionProvenance"
+                 ],
+    "properties":  {
+                       "schemaVersion":  {
+                                             "const":  1
+                                         },
+                       "exam":  {
+                                    "type":  "object",
+                                    "required":  [
+                                                     "id",
+                                                     "notification",
+                                                     "sourceStatus",
+                                                     "partLabelStatus",
+                                                     "scheme"
+                                                 ],
+                                    "properties":  {
+                                                       "id":  {
+                                                                  "const":  "tnpsc-ccse-iv-2027"
+                                                              },
+                                                       "notification":  {
+                                                                            "type":  "string"
+                                                                        },
+                                                       "sourceStatus":  {
+                                                                            "enum":  [
+                                                                                         "verified",
+                                                                                         "pending-notification-annexure-check",
+                                                                                         "superseded"
+                                                                                     ]
+                                                                        },
+                                                       "partLabelStatus":  {
+                                                                               "enum":  [
+                                                                                            "verified",
+                                                                                            "pending-rendered-page-check"
+                                                                                        ]
+                                                                           },
+                                                       "scheme":  {
+                                                                      "type":  "object",
+                                                                      "required":  [
+                                                                                       "questions",
+                                                                                       "marks",
+                                                                                       "durationMinutes"
+                                                                                   ],
+                                                                      "properties":  {
+                                                                                         "questions":  {
+                                                                                                           "type":  "integer",
+                                                                                                           "minimum":  1
+                                                                                                       },
+                                                                                         "marks":  {
+                                                                                                       "type":  "integer",
+                                                                                                       "minimum":  1
+                                                                                                   },
+                                                                                         "durationMinutes":  {
+                                                                                                                 "type":  "integer",
+                                                                                                                 "minimum":  1
+                                                                                                             },
+                                                                                         "partAQualifyingMarks":  {
+                                                                                                                      "type":  "integer",
+                                                                                                                      "minimum":  0
+                                                                                                                  }
+                                                                                     },
+                                                                      "additionalProperties":  false
+                                                                  }
+                                                   },
+                                    "additionalProperties":  false
+                                },
+                       "subjects":  {
+                                        "type":  "array",
+                                        "items":  {
+                                                      "$ref":  "#/$defs/subject"
+                                                  },
+                                        "minItems":  3
+                                    },
+                       "questionProvenance":  {
+                                                  "type":  "object",
+                                                  "required":  [
+                                                                   "originalPractice",
+                                                                   "verifiedPreviousYear"
+                                                               ],
+                                                  "properties":  {
+                                                                     "originalPractice":  {
+                                                                                              "const":  "separate-store"
+                                                                                          },
+                                                                     "verifiedPreviousYear":  {
+                                                                                                  "const":  "separate-store; evidence-required"
+                                                                                              }
+                                                                 },
+                                                  "additionalProperties":  false
+                                              }
+                   },
+    "$defs":  {
+                  "localized":  {
+                                    "type":  "object",
+                                    "required":  [
+                                                     "en",
+                                                     "ta"
+                                                 ],
+                                    "properties":  {
+                                                       "en":  {
+                                                                  "type":  "string",
+                                                                  "minLength":  1
+                                                              },
+                                                       "ta":  {
+                                                                  "type":  "string",
+                                                                  "minLength":  1
+                                                              }
+                                                   },
+                                    "additionalProperties":  false
+                                },
+                  "source":  {
+                                 "type":  "object",
+                                 "required":  [
+                                                  "document",
+                                                  "status"
+                                              ],
+                                 "properties":  {
+                                                    "document":  {
+                                                                     "type":  "string"
+                                                                 },
+                                                    "page":  {
+                                                                 "type":  "integer",
+                                                                 "minimum":  1
+                                                             },
+                                                    "annexure":  {
+                                                                     "type":  "string"
+                                                                 },
+                                                    "url":  {
+                                                                "type":  "string",
+                                                                "format":  "uri"
+                                                            },
+                                                    "checkedAt":  {
+                                                                      "type":  "string",
+                                                                      "format":  "date"
+                                                                  },
+                                                    "status":  {
+                                                                   "enum":  [
+                                                                                "verified",
+                                                                                "pending-2026-compare",
+                                                                                "pending-review",
+                                                                                "superseded"
+                                                                            ]
+                                                               }
+                                                },
+                                 "additionalProperties":  false
+                             },
+                  "item":  {
+                               "type":  "object",
+                               "required":  [
+                                                "id",
+                                                "type",
+                                                "title",
+                                                "lessonStatus",
+                                                "practiceStatus",
+                                                "revisionStatus",
+                                                "source"
+                                            ],
+                               "properties":  {
+                                                  "id":  {
+                                                             "type":  "string",
+                                                             "pattern":  "^[A-Z]{2,4}-U[0-9]+-[0-9]{2,}$"
+                                                         },
+                                                  "type":  {
+                                                               "enum":  [
+                                                                            "topic",
+                                                                            "subtopic"
+                                                                        ]
+                                                           },
+                                                  "title":  {
+                                                                "$ref":  "#/$defs/localized"
+                                                            },
+                                                  "lessonStatus":  {
+                                                                       "enum":  [
+                                                                                    "todo",
+                                                                                    "in-progress",
+                                                                                    "complete",
+                                                                                    "not-applicable"
+                                                                                ]
+                                                                   },
+                                                  "practiceStatus":  {
+                                                                         "enum":  [
+                                                                                      "todo",
+                                                                                      "in-progress",
+                                                                                      "complete",
+                                                                                      "not-applicable"
+                                                                                  ]
+                                                                     },
+                                                  "revisionStatus":  {
+                                                                         "enum":  [
+                                                                                      "todo",
+                                                                                      "in-progress",
+                                                                                      "complete",
+                                                                                      "not-applicable"
+                                                                                  ]
+                                                                     },
+                                                  "source":  {
+                                                                 "$ref":  "#/$defs/source"
+                                                             },
+                                                  "children":  {
+                                                                   "type":  "array",
+                                                                   "items":  {
+                                                                                 "$ref":  "#/$defs/item"
+                                                                             }
+                                                               },
+                                                  "officialSyllabus":  {
+                                                                           "type":  "boolean"
+                                                                       },
+                                                  "extraPractice":  {
+                                                                        "type":  "boolean"
+                                                                    }
+                                              },
+                               "additionalProperties":  false
+                           },
+                  "unit":  {
+                               "type":  "object",
+                               "required":  [
+                                                "id",
+                                                "title",
+                                                "source",
+                                                "items"
+                                            ],
+                               "properties":  {
+                                                  "id":  {
+                                                             "type":  "string"
+                                                         },
+                                                  "title":  {
+                                                                "$ref":  "#/$defs/localized"
+                                                            },
+                                                  "questionCount":  {
+                                                                        "type":  "integer",
+                                                                        "minimum":  0
+                                                                    },
+                                                  "source":  {
+                                                                 "$ref":  "#/$defs/source"
+                                                             },
+                                                  "items":  {
+                                                                "type":  "array",
+                                                                "items":  {
+                                                                              "$ref":  "#/$defs/item"
+                                                                          }
+                                                            }
+                                              },
+                               "additionalProperties":  false
+                           },
+                  "subject":  {
+                                  "type":  "object",
+                                  "required":  [
+                                                   "id",
+                                                   "order",
+                                                   "name",
+                                                   "questionCount",
+                                                   "units"
+                                               ],
+                                  "properties":  {
+                                                     "id":  {
+                                                                "enum":  [
+                                                                             "TAMIL",
+                                                                             "GENERAL_STUDIES",
+                                                                             "APTITUDE_MENTAL_ABILITY"
+                                                                         ]
+                                                            },
+                                                     "order":  {
+                                                                   "type":  "integer",
+                                                                   "minimum":  1
+                                                               },
+                                                     "name":  {
+                                                                  "$ref":  "#/$defs/localized"
+                                                              },
+                                                     "questionCount":  {
+                                                                           "type":  "integer",
+                                                                           "minimum":  0
+                                                                       },
+                                                     "units":  {
+                                                                   "type":  "array",
+                                                                   "items":  {
+                                                                                 "$ref":  "#/$defs/unit"
+                                                                             }
+                                                               }
+                                                 },
+                                  "additionalProperties":  false
+                              }
+              },
+    "additionalProperties":  false
+}
