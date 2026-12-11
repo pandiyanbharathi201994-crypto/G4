@@ -6,17 +6,17 @@ async function fetchJson(path) {
 
 export async function loadAppData() {
   const [syllabus, englishAlternative, lessonsTa, lessonsGs, lessonsAm, lessonsEn, qTa, qGs, qAm, qEn, englishTranslations] = await Promise.all([
-    fetchJson('./data/syllabus.json'),
-    fetchJson('./data/syllabus-english.json'),
-    fetchJson('./data/lessons-tamil.json'),
-    fetchJson('./data/lessons-gs.json'),
-    fetchJson('./data/lessons-aptitude.json'),
-    fetchJson('./data/lessons-english.json'),
-    fetchJson('./data/questions-tamil.json'),
-    fetchJson('./data/questions-gs.json'),
-    fetchJson('./data/questions-aptitude.json'),
-    fetchJson('./data/questions-english.json'),
-    fetchJson('./data/translations-en.json')
+    fetchJson('./syllabus.json'),
+    fetchJson('./syllabus-english.json'),
+    fetchJson('./lessons-tamil.json'),
+    fetchJson('./lessons-gs.json'),
+    fetchJson('./lessons-aptitude.json'),
+    fetchJson('./lessons-english.json'),
+    fetchJson('./questions-tamil.json'),
+    fetchJson('./questions-gs.json'),
+    fetchJson('./questions-aptitude.json'),
+    fetchJson('./questions-english.json'),
+    fetchJson('./translations-en.json')
   ]);
 
   syllabus.englishAlternative = englishAlternative;
