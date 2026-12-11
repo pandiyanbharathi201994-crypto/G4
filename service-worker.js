@@ -1,31 +1,31 @@
 'use strict';
 
 const PREFIX = 'tnpsc-g4-';
-const CACHE = `${PREFIX}shell-v11`;
+const CACHE = `${PREFIX}shell-v12`;
 
 const APP_FILES = [
   './',
   './index.html',
-  './styles.css?v=11',
-  './manifest.json?v=11',
+  './styles.css?v=12',
+  './manifest.json?v=12',
   './offline.html',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './src/app.js?v=11',
-  './src/storage.js',
-  './src/data.js',
-  './src/quiz.js',
-  './data/syllabus.json',
-  './data/lessons-tamil.json',
-  './data/lessons-gs.json',
-  './data/lessons-aptitude.json',
-  './data/questions-tamil.json',
-  './data/questions-gs.json',
-  './data/questions-aptitude.json',
-  './data/syllabus-english.json',
-  './data/lessons-english.json',
-  './data/questions-english.json',
-  './data/translations-en.json'
+  './icon-192.png',
+  './icon-512.png',
+  './app.js?v=12',
+  './storage.js',
+  './data.js',
+  './quiz.js',
+  './syllabus.json',
+  './lessons-tamil.json',
+  './lessons-gs.json',
+  './lessons-aptitude.json',
+  './questions-tamil.json',
+  './questions-gs.json',
+  './questions-aptitude.json',
+  './syllabus-english.json',
+  './lessons-english.json',
+  './questions-english.json',
+  './translations-en.json'
 ];
 
 self.addEventListener('install', (event) => {
