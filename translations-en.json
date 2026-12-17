@@ -1,0 +1,1092 @@
+{
+    "orig-gs-001":  {
+                        "en":  "In the SI system, what is the base unit of electric current?",
+                        "optionsEn":  [
+                                          "Volt",
+                                          "Ampere",
+                                          "Ohm",
+                                          "Watt"
+                                      ],
+                        "expEn":  "The SI base unit of electric current is the ampere (A). Voltage is measured in volts, resistance in ohms, and power in watts."
+                    },
+    "orig-gs-002":  {
+                        "en":  "Which type of mirror is used as a vehicle rear-view mirror?",
+                        "optionsEn":  [
+                                          "Concave mirror",
+                                          "Convex mirror",
+                                          "Plane mirror",
+                                          "Cylindrical mirror"
+                                      ],
+                        "expEn":  "A convex mirror gives an upright, smaller image and a wider field of view, so it is used as a vehicle rear-view mirror."
+                    },
+    "orig-gs-003":  {
+                        "en":  "Which natural acid is found in lemons?",
+                        "optionsEn":  [
+                                          "Acetic acid",
+                                          "Citric acid",
+                                          "Tartaric acid",
+                                          "Formic acid"
+                                      ],
+                        "expEn":  "Lemons and oranges contain citric acid; vinegar contains acetic acid, tamarind contains tartaric acid, and ants produce formic acid."
+                    },
+    "orig-gs-004":  {
+                        "en":  "Which disease is caused by vitamin C deficiency?",
+                        "optionsEn":  [
+                                          "Night blindness",
+                                          "Beriberi",
+                                          "Scurvy",
+                                          "Rickets"
+                                      ],
+                        "expEn":  "A deficiency of vitamin C (ascorbic acid) causes scurvy, which can cause bleeding gums."
+                    },
+    "orig-gs-005":  {
+                        "en":  "In which atmospheric layer is the ozone layer found?",
+                        "optionsEn":  [
+                                          "Troposphere",
+                                          "Stratosphere",
+                                          "Mesosphere",
+                                          "Thermosphere"
+                                      ],
+                        "expEn":  "The ozone layer, which absorbs much of the Sun’s ultraviolet radiation, is in the stratosphere."
+                    },
+    "orig-gs-006":  {
+                        "en":  "Which longitude is used to determine Indian Standard Time (IST)?",
+                        "optionsEn":  [
+                                          "72°30′ E",
+                                          "82°30′ E",
+                                          "90°00′ E",
+                                          "77°30′ E"
+                                      ],
+                        "expEn":  "The 82°30′ east meridian, which passes near Mirzapur in Uttar Pradesh, is the reference meridian for IST (GMT +5:30)."
+                    },
+    "orig-gs-007":  {
+                        "en":  "Which monsoon brings Tamil Nadu most of its rainfall?",
+                        "optionsEn":  [
+                                          "Southwest monsoon",
+                                          "Northeast monsoon",
+                                          "Western disturbances",
+                                          "Sea breeze"
+                                      ],
+                        "expEn":  "The northeast monsoon, from October to December, brings about 48% of Tamil Nadu’s annual rainfall."
+                    },
+    "orig-gs-008":  {
+                        "en":  "Which is Tamil Nadu’s perennial river?",
+                        "optionsEn":  [
+                                          "Kaveri",
+                                          "Vaigai",
+                                          "Thamirabarani",
+                                          "Palar"
+                                      ],
+                        "expEn":  "The Thamirabarani rises in the Pothigai Hills and receives water from both monsoon seasons, so it is perennial."
+                    },
+    "orig-gs-009":  {
+                        "en":  "Which soil type is best suited for cotton cultivation?",
+                        "optionsEn":  [
+                                          "Red soil",
+                                          "Black soil",
+                                          "Gravelly soil",
+                                          "Desert soil"
+                                      ],
+                        "expEn":  "Black (regur) soil retains moisture for a long time and is well suited for cotton cultivation."
+                    },
+    "orig-gs-010":  {
+                        "en":  "According to the 2011 Census, which district had Tamil Nadu’s highest literacy rate?",
+                        "optionsEn":  [
+                                          "Chennai",
+                                          "Coimbatore",
+                                          "Kanniyakumari",
+                                          "Madurai"
+                                      ],
+                        "expEn":  "According to the 2011 Census, Kanniyakumari ranked first in Tamil Nadu with a literacy rate of 91.75%; Dharmapuri ranked last."
+                    },
+    "orig-gs-011":  {
+                        "en":  "At which site was the Great Bath of the Indus Valley Civilisation discovered?",
+                        "optionsEn":  [
+                                          "Harappa",
+                                          "Mohenjo-daro",
+                                          "Lothal",
+                                          "Kalibangan"
+                                      ],
+                        "expEn":  "The Great Bath was discovered during excavations at Mohenjo-daro (excavated by R. D. Banerji in 1922)."
+                    },
+    "orig-gs-012":  {
+                        "en":  "Which inscription describes the Kudavolai electoral system of the later Cholas?",
+                        "optionsEn":  [
+                                          "Ashokan inscription",
+                                          "Uthiramerur inscription",
+                                          "Allahabad pillar inscription",
+                                          "Hathigumpha inscription"
+                                      ],
+                        "expEn":  "The Uthiramerur inscription from the reign of Parantaka I describes the village-assembly Kudavolai system."
+                    },
+    "orig-gs-013":  {
+                        "en":  "What was the council of eight ministers under Shivaji called?",
+                        "optionsEn":  [
+                                          "Navaratnas",
+                                          "Ashtadiggajas",
+                                          "Ashtapradhan",
+                                          "Mansabdari"
+                                      ],
+                        "expEn":  "Shivaji’s council of eight ministers was called the Ashtapradhan. Krishnadevaraya’s court poets were called the Ashtadiggajas."
+                    },
+    "orig-gs-014":  {
+                        "en":  "Who founded the Brahmo Samaj in 1828?",
+                        "optionsEn":  [
+                                          "Swami Dayananda Saraswati",
+                                          "Raja Ram Mohan Roy",
+                                          "Ishwar Chandra Vidyasagar",
+                                          "Swami Vivekananda"
+                                      ],
+                        "expEn":  "Raja Ram Mohan Roy founded the Brahmo Samaj in 1828 and campaigned against sati, which was prohibited by law in 1829."
+                    },
+    "orig-gs-015":  {
+                        "en":  "In which year was the Indian National Congress (INC) founded?",
+                        "optionsEn":  [
+                                          "1857",
+                                          "1885",
+                                          "1905",
+                                          "1916"
+                                      ],
+                        "expEn":  "The Indian National Congress was founded in Bombay on 28 December 1885, with W. C. Bonnerjee as its first president."
+                    },
+    "orig-gs-016":  {
+                        "en":  "Where did Gandhi lead his first satyagraha in India?",
+                        "optionsEn":  [
+                                          "Kheda",
+                                          "Champaran",
+                                          "Ahmedabad",
+                                          "Dandi"
+                                      ],
+                        "expEn":  "In 1917, Gandhi led his first satyagraha in Champaran, Bihar, in support of indigo farmers."
+                    },
+    "orig-gs-017":  {
+                        "en":  "Who founded the Swadeshi Steam Navigation Company in 1906?",
+                        "optionsEn":  [
+                                          "Subramania Bharati",
+                                          "V. O. Chidambaram Pillai",
+                                          "Subramania Siva",
+                                          "Vanchinathan"
+                                      ],
+                        "expEn":  "V. O. Chidambaram Pillai founded the Swadeshi Steam Navigation Company in Thoothukudi in 1906."
+                    },
+    "orig-gs-018":  {
+                        "en":  "Who led the Vedaranyam Salt Satyagraha in Tamil Nadu in 1930?",
+                        "optionsEn":  [
+                                          "K. Kamaraj",
+                                          "C. Rajagopalachari (Rajaji)",
+                                          "S. Satyamurti",
+                                          "V. O. Chidambaram Pillai"
+                                      ],
+                        "expEn":  "Led by Rajaji, a group of volunteers marched from Tiruchirappalli to Vedaranyam to conduct the Salt Satyagraha."
+                    },
+    "orig-gs-019":  {
+                        "en":  "In which year did Tiruppur Kumaran, known as Kodikatha Kumaran, die while protecting the national flag?",
+                        "optionsEn":  [
+                                          "1927",
+                                          "1930",
+                                          "1932",
+                                          "1942"
+                                      ],
+                        "expEn":  "On 11 January 1932, he died during a civil-disobedience procession in Tiruppur while holding the national flag."
+                    },
+    "orig-gs-020":  {
+                        "en":  "How many languages are currently listed in the Eighth Schedule of the Constitution of India?",
+                        "optionsEn":  [
+                                          "14",
+                                          "18",
+                                          "22",
+                                          "24"
+                                      ],
+                        "expEn":  "The Eighth Schedule originally listed 14 languages; it currently lists 22."
+                    },
+    "orig-gs-021":  {
+                        "en":  "Who chaired the Drafting Committee of the Constituent Assembly of India?",
+                        "optionsEn":  [
+                                          "Dr Rajendra Prasad",
+                                          "Jawaharlal Nehru",
+                                          "Dr B. R. Ambedkar",
+                                          "Sardar Vallabhbhai Patel"
+                                      ],
+                        "expEn":  "Dr B. R. Ambedkar chaired the seven-member Drafting Committee, which was formed on 29 August 1947."
+                    },
+    "orig-gs-022":  {
+                        "en":  "Which Constitutional Amendment added the words ‘Socialist’ and ‘Secular’ to the Preamble?",
+                        "optionsEn":  [
+                                          "24th Amendment",
+                                          "42nd Amendment (1976)",
+                                          "44th Amendment (1978)",
+                                          "86th Amendment"
+                                      ],
+                        "expEn":  "The 42nd Amendment in 1976 added ‘Socialist’, ‘Secular’ and ‘Integrity’ to the Preamble."
+                    },
+    "orig-gs-023":  {
+                        "en":  "Which was the first Indian state formed on a linguistic basis?",
+                        "optionsEn":  [
+                                          "Tamil Nadu",
+                                          "Andhra State",
+                                          "Maharashtra",
+                                          "Karnataka"
+                                      ],
+                        "expEn":  "Following Potti Sriramulu’s fast, Andhra State was formed on 1 October 1953."
+                    },
+    "orig-gs-024":  {
+                        "en":  "Which Article of the Constitution abolishes untouchability?",
+                        "optionsEn":  [
+                                          "Article 14",
+                                          "Article 17",
+                                          "Article 19",
+                                          "Article 21"
+                                      ],
+                        "expEn":  "Article 17 abolishes untouchability and makes its practice in any form punishable by law."
+                    },
+    "orig-gs-025":  {
+                        "en":  "Which provision did Dr Ambedkar describe as the ‘heart and soul’ of the Constitution?",
+                        "optionsEn":  [
+                                          "The Preamble",
+                                          "Article 32 (Right to Constitutional Remedies)",
+                                          "Article 40",
+                                          "Fundamental Duties"
+                                      ],
+                        "expEn":  "Ambedkar used this phrase for Article 32, which allows people to approach the Supreme Court to enforce Fundamental Rights."
+                    },
+    "orig-gs-026":  {
+                        "en":  "Which Article guarantees free and compulsory education for children aged 6 to 14?",
+                        "optionsEn":  [
+                                          "Article 20",
+                                          "Article 21A",
+                                          "Article 24",
+                                          "Article 45"
+                                      ],
+                        "expEn":  "The 86th Amendment (2002) inserted Article 21A as a Fundamental Right to free and compulsory education for children aged 6–14."
+                    },
+    "orig-gs-027":  {
+                        "en":  "On whose recommendation were the Fundamental Duties (Part IVA, Article 51A) added?",
+                        "optionsEn":  [
+                                          "Sarkaria Commission",
+                                          "Swaran Singh Committee",
+                                          "Rajamannar Committee",
+                                          "Mandal Commission"
+                                      ],
+                        "expEn":  "Ten Fundamental Duties were added through the 42nd Amendment in 1976, following the Swaran Singh Committee’s recommendation."
+                    },
+    "orig-gs-028":  {
+                        "en":  "What is the minimum age to be eligible for election as President of India?",
+                        "optionsEn":  [
+                                          "25 years",
+                                          "30 years",
+                                          "35 years",
+                                          "40 years"
+                                      ],
+                        "expEn":  "The minimum age to be elected President of India is 35 years."
+                    },
+    "orig-gs-029":  {
+                        "en":  "In which House of Parliament can a Money Bill be introduced?",
+                        "optionsEn":  [
+                                          "Rajya Sabha",
+                                          "Lok Sabha",
+                                          "Either House",
+                                          "The President’s Office"
+                                      ],
+                        "expEn":  "Under Articles 109 and 110, a Money Bill can be introduced only in the Lok Sabha."
+                    },
+    "orig-gs-030":  {
+                        "en":  "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions?",
+                        "optionsEn":  [
+                                          "71st Amendment",
+                                          "73rd Amendment (1992)",
+                                          "74th Amendment",
+                                          "86th Amendment"
+                                      ],
+                        "expEn":  "The 73rd Amendment (1992) gave constitutional status to Panchayats through Part IX and the Eleventh Schedule."
+                    },
+    "orig-gs-031":  {
+                        "en":  "Which committee was set up by the Tamil Nadu Government in 1969 to examine Centre–State relations?",
+                        "optionsEn":  [
+                                          "Sarkaria Commission",
+                                          "Rajamannar Committee",
+                                          "Punchhi Commission",
+                                          "Balwant Rai Mehta Committee"
+                                      ],
+                        "expEn":  "The Tamil Nadu Government appointed a committee in 1969 under Dr P. V. Rajamannar to examine Centre–State relations."
+                    },
+    "orig-gs-032":  {
+                        "en":  "Which Constitutional Amendment lowered the voting age from 21 to 18?",
+                        "optionsEn":  [
+                                          "42nd Amendment",
+                                          "61st Amendment (1988)",
+                                          "73rd Amendment",
+                                          "91st Amendment"
+                                      ],
+                        "expEn":  "The 61st Amendment Act, 1988, lowered the voting age from 21 to 18."
+                    },
+    "orig-gs-033":  {
+                        "en":  "Which state was the first in India to establish a Lokayukta?",
+                        "optionsEn":  [
+                                          "Tamil Nadu",
+                                          "Karnataka",
+                                          "Maharashtra (1971)",
+                                          "Kerala"
+                                      ],
+                        "expEn":  "Maharashtra became the first Indian state to establish a Lokayukta in 1971."
+                    },
+    "orig-gs-034":  {
+                        "en":  "When did the Right to Information Act come into effect?",
+                        "optionsEn":  [
+                                          "2002",
+                                          "2005 (12 October)",
+                                          "2008",
+                                          "2010"
+                                      ],
+                        "expEn":  "The RTI Act came into force on 12 October 2005. Public authorities generally have 30 days to provide information."
+                    },
+    "orig-gs-035":  {
+                        "en":  "In which Schedule of the Constitution is the anti-defection law placed?",
+                        "optionsEn":  [
+                                          "Eighth Schedule",
+                                          "Ninth Schedule",
+                                          "Tenth Schedule",
+                                          "Eleventh Schedule"
+                                      ],
+                        "expEn":  "The 52nd Amendment (1985) added the anti-defection provisions to the Tenth Schedule."
+                    },
+    "orig-gs-036":  {
+                        "en":  "When was NITI Aayog established to replace the Planning Commission?",
+                        "optionsEn":  [
+                                          "15 August 2014",
+                                          "1 January 2015",
+                                          "1 April 2016",
+                                          "1 July 2017"
+                                      ],
+                        "expEn":  "NITI Aayog was established on 1 January 2015. The Prime Minister of India is its Chairperson."
+                    },
+    "orig-gs-037":  {
+                        "en":  "Whose economic model formed the basis of India’s Second Five-Year Plan (1956–61)?",
+                        "optionsEn":  [
+                                          "Harrod–Domar",
+                                          "P. C. Mahalanobis",
+                                          "Gadgil",
+                                          "Sukhamoy Chakravarty"
+                                      ],
+                        "expEn":  "The First Plan followed the Harrod–Domar model; the Second Plan followed P. C. Mahalanobis’s heavy-industry-focused model."
+                    },
+    "orig-gs-038":  {
+                        "en":  "In which year was the Reserve Bank of India nationalised?",
+                        "optionsEn":  [
+                                          "1935",
+                                          "1947",
+                                          "1949 (1 January)",
+                                          "1955"
+                                      ],
+                        "expEn":  "The RBI was established on 1 April 1935 and nationalised on 1 January 1949."
+                    },
+    "orig-gs-039":  {
+                        "en":  "Which Article of the Constitution provides for the Finance Commission?",
+                        "optionsEn":  [
+                                          "Article 266",
+                                          "Article 280",
+                                          "Article 300A",
+                                          "Article 312"
+                                      ],
+                        "expEn":  "Under Article 280, the President constitutes a Finance Commission every five years."
+                    },
+    "orig-gs-040":  {
+                        "en":  "When did the Goods and Services Tax (GST) come into effect in India?",
+                        "optionsEn":  [
+                                          "8 November 2016",
+                                          "1 April 2017",
+                                          "1 July 2017",
+                                          "1 January 2018"
+                                      ],
+                        "expEn":  "GST came into effect on 1 July 2017 following the 101st Constitutional Amendment."
+                    },
+    "orig-gs-041":  {
+                        "en":  "Who is known as the Father of the White Revolution in India?",
+                        "optionsEn":  [
+                                          "M. S. Swaminathan",
+                                          "Dr Verghese Kurien",
+                                          "Sam Pitroda",
+                                          "Hiralal Chaudhuri"
+                                      ],
+                        "expEn":  "Dr Verghese Kurien, the architect of Operation Flood, is known as the Father of the White Revolution."
+                    },
+    "orig-gs-042":  {
+                        "en":  "How many days of employment per year does MGNREGA guarantee to a rural household?",
+                        "optionsEn":  [
+                                          "50 days",
+                                          "100 days",
+                                          "150 days",
+                                          "200 days"
+                                      ],
+                        "expEn":  "The MGNREGA Act (2005) guarantees rural households at least 100 days of wage employment in a financial year."
+                    },
+    "orig-gs-043":  {
+                        "en":  "Which Tamil Nadu industrial town is known as ‘Little Japan’?",
+                        "optionsEn":  [
+                                          "Tiruppur",
+                                          "Sivakasi",
+                                          "Coimbatore",
+                                          "Karur"
+                                      ],
+                        "expEn":  "Sivakasi is known as ‘Little Japan’ for its fireworks, matchbox and printing industries."
+                    },
+    "orig-gs-044":  {
+                        "en":  "In which district was Tamil Nadu’s first women’s Self-Help Group started in 1989?",
+                        "optionsEn":  [
+                                          "Madurai",
+                                          "Dharmapuri",
+                                          "Salem",
+                                          "Vellore"
+                                      ],
+                        "expEn":  "Tamil Nadu’s first women’s Self-Help Group was started in Dharmapuri district in 1989."
+                    },
+    "orig-gs-045":  {
+                        "en":  "What type of unemployment occurs when more people work in agriculture than are needed?",
+                        "optionsEn":  [
+                                          "Seasonal unemployment",
+                                          "Disguised unemployment",
+                                          "Technological unemployment",
+                                          "Educated unemployment"
+                                      ],
+                        "expEn":  "When extra workers have zero marginal productivity, the situation is called disguised unemployment."
+                    },
+    "orig-gs-046":  {
+                        "en":  "Which economists played a key role in developing the Human Development Index (HDI)?",
+                        "optionsEn":  [
+                                          "Adam Smith and Keynes",
+                                          "Mahbub ul Haq and Amartya Sen",
+                                          "Raghuram Rajan and Patel",
+                                          "Neogy and Singh"
+                                      ],
+                        "expEn":  "Mahbub ul Haq and Amartya Sen played key roles in developing the HDI for the UNDP’s 1990 Human Development Report."
+                    },
+    "orig-gs-047":  {
+                        "en":  "Which Amendment placed Tamil Nadu’s 69% reservation law in the Ninth Schedule?",
+                        "optionsEn":  [
+                                          "73rd Amendment",
+                                          "76th Amendment (1994)",
+                                          "86th Amendment",
+                                          "93rd Amendment"
+                                      ],
+                        "expEn":  "The 76th Amendment in 1994 placed Tamil Nadu’s 69% reservation law in the Ninth Schedule."
+                    },
+    "orig-gs-048":  {
+                        "en":  "On which date does the Tamil Nadu Government observe Social Justice Day?",
+                        "optionsEn":  [
+                                          "14 April",
+                                          "17 September",
+                                          "26 November",
+                                          "6 December"
+                                      ],
+                        "expEn":  "Social Justice Day is observed on 17 September, the birth anniversary of Periyar."
+                    },
+    "orig-gs-049":  {
+                        "en":  "Who introduced the Mid-Day Meal Scheme across Tamil Nadu?",
+                        "optionsEn":  [
+                                          "C. Rajagopalachari",
+                                          "K. Kamaraj (1956)",
+                                          "C. N. Annadurai",
+                                          "M. G. Ramachandran"
+                                      ],
+                        "expEn":  "Kamaraj introduced the Mid-Day Meal Scheme in 1956; M. G. Ramachandran expanded it as the Nutritious Meal Scheme in 1982."
+                    },
+    "orig-gs-050":  {
+                        "en":  "Approximately how long is Tamil Nadu’s coastline?",
+                        "optionsEn":  [
+                                          "650 km",
+                                          "820 km",
+                                          "1,076 km",
+                                          "1,450 km"
+                                      ],
+                        "expEn":  "Tamil Nadu has a coastline of about 1,076 km, the second longest among Indian states after Gujarat."
+                    },
+    "orig-gs-051":  {
+                        "en":  "Which Tamil Nadu scheme provides ₹1,000 per month to eligible girl students pursuing higher education after studying in Government schools from Classes 6 to 12?",
+                        "optionsEn":  [
+                                          "Naan Mudhalvan",
+                                          "Pudhumai Penn Scheme",
+                                          "Illam Thedi Kalvi",
+                                          "Ennum Ezhuthum"
+                                      ],
+                        "expEn":  "The Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme, known as Pudhumai Penn, provides eligible students ₹1,000 per month."
+                    },
+    "orig-gs-052":  {
+                        "en":  "Which Tamil Nadu scheme develops students’ skills and employability?",
+                        "optionsEn":  [
+                                          "Makkalai Thedi Maruthuvam",
+                                          "Naan Mudhalvan",
+                                          "Muthalvarin Mugavari",
+                                          "Valar Tamil"
+                                      ],
+                        "expEn":  "The Naan Mudhalvan scheme provides career and skills training for college and school students."
+                    },
+    "orig-gs-053":  {
+                        "en":  "Which of the following is a direct tax?",
+                        "optionsEn":  [
+                                          "GST",
+                                          "Customs duty",
+                                          "Income tax",
+                                          "Excise duty"
+                                      ],
+                        "expEn":  "Income tax and corporation tax are direct taxes. GST and customs duty are indirect taxes."
+                    },
+    "orig-gs-054":  {
+                        "en":  "Which Tamil Nadu city is known as the ‘Dollar City’ for its knitwear industry?",
+                        "optionsEn":  [
+                                          "Erode",
+                                          "Tiruppur",
+                                          "Dindigul",
+                                          "Namakkal"
+                                      ],
+                        "expEn":  "Tiruppur is called the ‘Dollar City’ because of its major role in knitwear exports."
+                    },
+    "orig-gs-055":  {
+                        "en":  "Which Tamil Nadu scheme brings screening and medicines for conditions such as hypertension and diabetes to people’s homes?",
+                        "optionsEn":  [
+                                          "Inuyir Kappom",
+                                          "Makkalai Thedi Maruthuvam",
+                                          "Nalam Kaakkum Thittam",
+                                          "Varumun Kaappom"
+                                      ],
+                        "expEn":  "Makkalai Thedi Maruthuvam provides doorstep care and treatment for non-communicable diseases."
+                    },
+    "orig-gs-056":  {
+                        "en":  "In which district is the Keezhadi excavation site, known for its Sangam-age urban settlement, located?",
+                        "optionsEn":  [
+                                          "Madurai",
+                                          "Sivaganga",
+                                          "Thoothukudi",
+                                          "Erode"
+                                      ],
+                        "expEn":  "Keezhadi is in Sivaganga district, on the banks of the Vaigai River."
+                    },
+    "orig-gs-057":  {
+                        "en":  "On the bank of which river is Adichanallur, known for its burial urns, located?",
+                        "optionsEn":  [
+                                          "Kaveri",
+                                          "Vaigai",
+                                          "Thamirabarani",
+                                          "Noyyal"
+                                      ],
+                        "expEn":  "Adichanallur is in Thoothukudi district on the banks of the Thamirabarani River."
+                    },
+    "orig-gs-058":  {
+                        "en":  "Which archaeological site provides evidence of ancient maritime trade with the Romans?",
+                        "optionsEn":  [
+                                          "Arikamedu",
+                                          "Kodumanal",
+                                          "Paiyampalli",
+                                          "Anaimalai"
+                                      ],
+                        "expEn":  "Arikamedu, near Puducherry, has yielded Roman pottery and coins that provide evidence of trade links."
+                    },
+    "orig-gs-059":  {
+                        "en":  "In the five-fold Tamil landscape classification, what does Marutham represent?",
+                        "optionsEn":  [
+                                          "Mountains and adjoining areas",
+                                          "Forests and adjoining areas",
+                                          "Farmland and adjoining areas",
+                                          "Coast and adjoining areas"
+                                      ],
+                        "expEn":  "The five landscapes are Kurinji (mountains), Mullai (forests), Marutham (farmland), Neithal (coast) and Palai (arid land)."
+                    },
+    "orig-gs-060":  {
+                        "en":  "Who composed the famous Purananuru poem beginning ‘Yaadhum Oore Yaavarum Kelir’?",
+                        "optionsEn":  [
+                                          "Kapilar",
+                                          "Kaniyan Poongundranar",
+                                          "Nakkirar",
+                                          "Avvaiyar"
+                                      ],
+                        "expEn":  "The famous verse is Purananuru poem 192, composed by Kaniyan Poongundranar."
+                    },
+    "orig-gs-061":  {
+                        "en":  "Who wrote ‘Prathapa Mudaliar Charithram’ (1879), regarded as the first Tamil novel?",
+                        "optionsEn":  [
+                                          "Kalki",
+                                          "Mayuram Vedanayagam Pillai",
+                                          "Rajam Iyer",
+                                          "Madhaviah"
+                                      ],
+                        "expEn":  "Mayuram Vedanayagam Pillai wrote Prathapa Mudaliar Charithram in 1879, regarded as the first Tamil novel."
+                    },
+    "orig-gs-062":  {
+                        "en":  "Which work in the Ettuthokai anthology contains both akam and puram themes?",
+                        "optionsEn":  [
+                                          "Purananuru",
+                                          "Natrinai",
+                                          "Paripadal",
+                                          "Pathitrupathu"
+                                      ],
+                        "expEn":  "In the Ettuthokai, five works are mainly akam, two are puram (Purananuru and Pathitrupathu), and Paripadal includes both akam and puram themes."
+                    },
+    "orig-gs-063":  {
+                        "en":  "What idea is emphasised by the Thirukkural line ‘Pirappokkum ella uyirkkum’?",
+                        "optionsEn":  [
+                                          "Economic inequality",
+                                          "All people are equal by birth",
+                                          "Rules of warfare",
+                                          "Rules of trade"
+                                      ],
+                        "expEn":  "The couplet says that all living beings are equal by birth; distinctions arise from differences in their actions."
+                    },
+    "orig-gs-064":  {
+                        "en":  "Which of the following is NOT one of the six constituents of a state listed in the Thirukkural?",
+                        "optionsEn":  [
+                                          "Army and people",
+                                          "Food and ministers",
+                                          "Allies and fortifications",
+                                          "Caste and religion"
+                                      ],
+                        "expEn":  "The six constituents (Kural 381) are army, people, food/resources, ministers, allies and fortifications."
+                    },
+    "orig-gs-065":  {
+                        "en":  "What value is praised in the Thirukkural couplet ‘Paguthundu palluyir ombudhal…’?",
+                        "optionsEn":  [
+                                          "Solitude",
+                                          "Sharing food and caring for living beings",
+                                          "Luxury",
+                                          "Authority"
+                                      ],
+                        "expEn":  "The couplet praises sharing one’s food with others and protecting living beings as the foremost of virtues."
+                    },
+    "orig-gs-066":  {
+                        "en":  "Who was the first Tamil Nadu Poligar to resist the British by refusing to pay tax?",
+                        "optionsEn":  [
+                                          "Veerapandiya Kattabomman",
+                                          "Poolithevan",
+                                          "Dheeran Chinnamalai",
+                                          "Marudhu Pandiyar"
+                                      ],
+                        "expEn":  "Poolithevan, the Poligar of Nelkattumseval, was an early leader to resist the British, beginning around 1755."
+                    },
+    "orig-gs-067":  {
+                        "en":  "In which year was Veerapandiya Kattabomman hanged at Kayathar?",
+                        "optionsEn":  [
+                                          "1795",
+                                          "16 October 1799",
+                                          "1801",
+                                          "1806"
+                                      ],
+                        "expEn":  "Veerapandiya Kattabomman was hanged at Kayathar on 16 October 1799."
+                    },
+    "orig-gs-068":  {
+                        "en":  "Who issued the Tiruchirappalli Proclamation in 1801?",
+                        "optionsEn":  [
+                                          "Poolithevan and Ondiveeran",
+                                          "The Marudhu brothers",
+                                          "Dheeran Chinnamalai",
+                                          "Velu Nachiyar"
+                                      ],
+                        "expEn":  "The Marudhu brothers issued the 1801 Tiruchirappalli Proclamation, calling on people to unite against British rule."
+                    },
+    "orig-gs-069":  {
+                        "en":  "On which date did the Vellore Mutiny break out?",
+                        "optionsEn":  [
+                                          "16 June 1801",
+                                          "10 July 1806",
+                                          "10 May 1857",
+                                          "28 December 1885"
+                                      ],
+                        "expEn":  "Indian soldiers revolted against the British at Vellore Fort on 10 July 1806."
+                    },
+    "orig-gs-070":  {
+                        "en":  "Who was the first woman to take part in the Vedaranyam Salt Satyagraha and go to prison?",
+                        "optionsEn":  [
+                                          "Ambujammal",
+                                          "Rukmini Lakshmipathi",
+                                          "Anjalai Ammal",
+                                          "Muthulakshmi Reddy"
+                                      ],
+                        "expEn":  "Rukmini Lakshmipathi took part in the Salt Satyagraha and became the first woman from the campaign to be imprisoned."
+                    },
+    "orig-gs-071":  {
+                        "en":  "Who founded the Sathya Dharma Salai at Vadalur in 1867 to provide food to the hungry?",
+                        "optionsEn":  [
+                                          "Vaikunda Swamigal",
+                                          "Ramalinga Adigal (Vallalar)",
+                                          "Iyothee Thass",
+                                          "Maraimalai Adigal"
+                                      ],
+                        "expEn":  "Vallalar founded the Samarasa Suddha Sanmarga Sangam in 1865 and the Sathya Dharma Salai at Vadalur in 1867."
+                    },
+    "orig-gs-072":  {
+                        "en":  "Which social reformer started the weekly journal ‘Oru Paisa Tamilan’ in 1907?",
+                        "optionsEn":  [
+                                          "Rettamalai Srinivasan",
+                                          "Iyothee Thass Pandithar",
+                                          "M. C. Raja",
+                                          "Periyar"
+                                      ],
+                        "expEn":  "Pandithar Iyothee Thass started Oru Paisa Tamilan in 1907; it was later renamed Tamilan."
+                    },
+    "orig-gs-073":  {
+                        "en":  "In which year was the Justice Party (South Indian Liberal Federation) founded?",
+                        "optionsEn":  [
+                                          "1912",
+                                          "1916",
+                                          "1920",
+                                          "1925"
+                                      ],
+                        "expEn":  "The party was founded on 20 November 1916 by C. Natesa Mudaliar, T. M. Nair and P. Theagaraya Chetty."
+                    },
+    "orig-gs-074":  {
+                        "en":  "Who founded the Self-Respect Movement in 1925?",
+                        "optionsEn":  [
+                                          "C. N. Annadurai",
+                                          "Periyar E. V. Ramasamy",
+                                          "Maraimalai Adigal",
+                                          "M. Singaravelar"
+                                      ],
+                        "expEn":  "Periyar E. V. Ramasamy founded the Self-Respect Movement in 1925."
+                    },
+    "orig-gs-075":  {
+                        "en":  "Who organised India’s first May Day celebration in Chennai on 1 May 1923?",
+                        "optionsEn":  [
+                                          "M. Singaravelar",
+                                          "Thiru. Vi. Kalyanasundaranar",
+                                          "V. O. Chidambaram Pillai",
+                                          "Subramania Siva"
+                                      ],
+                        "expEn":  "Labour leader M. Singaravelar organised India’s first May Day celebration in Chennai on 1 May 1923."
+                    },
+    "orig-gs-076":  {
+                        "en":  "Where is the well-known mangrove forest in Tamil Nadu located?",
+                        "optionsEn":  [
+                                          "Pichavaram",
+                                          "Ooty",
+                                          "Kodaikanal",
+                                          "Yercaud"
+                                      ],
+                        "expEn":  "Pichavaram in Cuddalore district is well known for its mangrove forests."
+                    },
+    "orig-gs-077":  {
+                        "en":  "On which route did India’s first passenger train run in 1853?",
+                        "optionsEn":  [
+                                          "Mumbai to Thane",
+                                          "Chennai to Arakkonam",
+                                          "Kolkata to Howrah",
+                                          "Delhi to Agra"
+                                      ],
+                        "expEn":  "India’s first passenger train ran in 1853 between Bori Bunder in Mumbai and Thane."
+                    },
+    "orig-gs-078":  {
+                        "en":  "What should you do first when a flood warning is issued?",
+                        "optionsEn":  [
+                                          "Move to a safe, higher place",
+                                          "Cross the river to escape",
+                                          "Touch electrical equipment",
+                                          "Ignore the warning"
+                                      ],
+                        "expEn":  "Follow official evacuation instructions, stay away from floodwater and move to a safe place on higher ground."
+                    },
+    "orig-gs-079":  {
+                        "en":  "Which major greenhouse gas is increased by human activities?",
+                        "optionsEn":  [
+                                          "Carbon dioxide",
+                                          "Argon",
+                                          "Neon",
+                                          "Helium"
+                                      ],
+                        "expEn":  "Burning coal, oil and gas releases carbon dioxide, increasing the greenhouse effect."
+                    },
+    "orig-gs-080":  {
+                        "en":  "Which is the highest peak in Tamil Nadu, located in the Nilgiri Hills?",
+                        "optionsEn":  [
+                                          "Doddabetta",
+                                          "Anamudi",
+                                          "Aanamudi",
+                                          "Mahendragiri"
+                                      ],
+                        "expEn":  "Doddabetta is in the Nilgiri Hills and is the highest peak in Tamil Nadu."
+                    },
+    "orig-am-001":  {
+                        "en":  "Evaluate: 18 + 12 ÷ 4 × 3 − 5 = ?",
+                        "optionsEn":  [
+                                          "17",
+                                          "22",
+                                          "24",
+                                          "13"
+                                      ],
+                        "expEn":  "By BODMAS, divide and multiply first: 12 ÷ 4 = 3, then 3 × 3 = 9. Next, 18 + 9 − 5 = 22."
+                    },
+    "orig-am-002":  {
+                        "en":  "What is the value of (85² − 15²) ÷ 70?",
+                        "optionsEn":  [
+                                          "80",
+                                          "90",
+                                          "100",
+                                          "110"
+                                      ],
+                        "expEn":  "Using a² − b² = (a + b)(a − b): (85 + 15)(85 − 15) ÷ 70 = 100 × 70 ÷ 70 = 100."
+                    },
+    "orig-am-003":  {
+                        "en":  "What is 25% of 240?",
+                        "optionsEn":  [
+                                          "40",
+                                          "50",
+                                          "60",
+                                          "80"
+                                      ],
+                        "expEn":  "240 × 25/100 = 240 ÷ 4 = 60."
+                    },
+    "orig-am-004":  {
+                        "en":  "An item costs ₹500. What is its selling price after a 10% discount?",
+                        "optionsEn":  [
+                                          "₹400",
+                                          "₹450",
+                                          "₹475",
+                                          "₹490"
+                                      ],
+                        "expEn":  "The discount is 10% of ₹500, or ₹50. Selling price = ₹500 − ₹50 = ₹450."
+                    },
+    "orig-am-005":  {
+                        "en":  "What is the highest common factor (HCF) of 24, 36 and 60?",
+                        "optionsEn":  [
+                                          "6",
+                                          "12",
+                                          "18",
+                                          "24"
+                                      ],
+                        "expEn":  "24 = 2³ × 3, 36 = 2² × 3², and 60 = 2² × 3 × 5. The common prime factors with the smallest powers give 2² × 3 = 12."
+                    },
+    "orig-am-006":  {
+                        "en":  "What is the least common multiple (LCM) of 12 and 18?",
+                        "optionsEn":  [
+                                          "24",
+                                          "30",
+                                          "36",
+                                          "72"
+                                      ],
+                        "expEn":  "12 = 2² × 3 and 18 = 2 × 3². The LCM is 2² × 3² = 36."
+                    },
+    "orig-am-007":  {
+                        "en":  "The HCF of two numbers is 4 and their LCM is 48. If one number is 12, what is the other?",
+                        "optionsEn":  [
+                                          "14",
+                                          "16",
+                                          "18",
+                                          "24"
+                                      ],
+                        "expEn":  "For two integers, their product equals HCF × LCM. Thus 12 × x = 4 × 48, so x = 16."
+                    },
+    "orig-am-008":  {
+                        "en":  "If A:B = 2:3 and B:C = 4:5, what is the ratio A:B:C?",
+                        "optionsEn":  [
+                                          "2:3:5",
+                                          "8:12:15",
+                                          "6:12:15",
+                                          "4:6:10"
+                                      ],
+                        "expEn":  "Make the B terms equal to 12: A:B = 8:12 and B:C = 12:15. Therefore A:B:C = 8:12:15."
+                    },
+    "orig-am-009":  {
+                        "en":  "What simple interest is earned on a principal of ₹2,000 at 5% per year for 3 years?",
+                        "optionsEn":  [
+                                          "₹200",
+                                          "₹250",
+                                          "₹300",
+                                          "₹350"
+                                      ],
+                        "expEn":  "Simple interest = P × R × T ÷ 100 = 2,000 × 5 × 3 ÷ 100 = ₹300."
+                    },
+    "orig-am-010":  {
+                        "en":  "What is the difference between compound interest and simple interest on ₹10,000 at 10% per year for 2 years?",
+                        "optionsEn":  [
+                                          "₹50",
+                                          "₹100",
+                                          "₹150",
+                                          "₹200"
+                                      ],
+                        "expEn":  "For two years, the difference is P(R/100)² = 10,000 × (10/100)² = ₹100."
+                    },
+    "orig-am-011":  {
+                        "en":  "What is the area of a circle with radius 7 cm? (π = 22/7)",
+                        "optionsEn":  [
+                                          "44 cm²",
+                                          "154 cm²",
+                                          "77 cm²",
+                                          "308 cm²"
+                                      ],
+                        "expEn":  "Area = πr² = (22/7) × 7 × 7 = 154 cm²."
+                    },
+    "orig-am-012":  {
+                        "en":  "What is the volume of a cube with side length 4 cm?",
+                        "optionsEn":  [
+                                          "16 cm³",
+                                          "32 cm³",
+                                          "64 cm³",
+                                          "96 cm³"
+                                      ],
+                        "expEn":  "The volume of a cube is a³. Therefore 4³ = 64 cm³."
+                    },
+    "orig-am-013":  {
+                        "en":  "A can complete a job in 10 days and B can complete the same job in 15 days. How many days will they take working together?",
+                        "optionsEn":  [
+                                          "5 days",
+                                          "6 days",
+                                          "8 days",
+                                          "12 days"
+                                      ],
+                        "expEn":  "Together, their time is (10 × 15) ÷ (10 + 15) = 150 ÷ 25 = 6 days."
+                    },
+    "orig-am-014":  {
+                        "en":  "The average of 5 numbers is 24. If 16 is removed, what is the average of the remaining 4 numbers?",
+                        "optionsEn":  [
+                                          "22",
+                                          "24",
+                                          "26",
+                                          "28"
+                                      ],
+                        "expEn":  "The total of the five numbers is 5 × 24 = 120. After removing 16, the total is 104; 104 ÷ 4 = 26."
+                    },
+    "orig-am-015":  {
+                        "en":  "A train travels at 72 km/h. What is its speed in metres per second (m/s)?",
+                        "optionsEn":  [
+                                          "15 m/s",
+                                          "18 m/s",
+                                          "20 m/s",
+                                          "25 m/s"
+                                      ],
+                        "expEn":  "To convert km/h to m/s, multiply by 5/18: 72 × 5/18 = 20 m/s."
+                    },
+    "orig-am-016":  {
+                        "en":  "In a code, CAT is written as 24 and DOG as 26. How is BAT written? (A=1, B=2, etc.)",
+                        "optionsEn":  [
+                                          "21",
+                                          "22",
+                                          "23",
+                                          "25"
+                                      ],
+                        "expEn":  "CAT = 3 + 1 + 20 = 24 and DOG = 4 + 15 + 7 = 26. Therefore BAT = 2 + 1 + 20 = 23."
+                    },
+    "orig-am-017":  {
+                        "en":  "A person walks 4 km north, then turns right and walks 3 km. How far are they from the starting point in a straight line?",
+                        "optionsEn":  [
+                                          "5 km",
+                                          "6 km",
+                                          "7 km",
+                                          "1 km"
+                                      ],
+                        "expEn":  "By the Pythagorean theorem, the distance is √(4² + 3²) = √25 = 5 km."
+                    },
+    "orig-am-018":  {
+                        "en":  "Arun is 7th from the front and 12th from the back in a line. How many people are in the line?",
+                        "optionsEn":  [
+                                          "17",
+                                          "18",
+                                          "19",
+                                          "20"
+                                      ],
+                        "expEn":  "Total people = 7 + 12 − 1 = 18; Arun is counted from both ends, so subtract one."
+                    },
+    "orig-am-019":  {
+                        "en":  "On a standard die, which number is opposite 2?",
+                        "optionsEn":  [
+                                          "3",
+                                          "4",
+                                          "5",
+                                          "6"
+                                      ],
+                        "expEn":  "On a standard die, opposite faces add up to 7. Therefore, 7 − 2 = 5."
+                    },
+    "orig-am-020":  {
+                        "en":  "On a standard die, 1 is opposite 6 and 2 is opposite 5. Which number is opposite 3?",
+                        "optionsEn":  [
+                                          "1",
+                                          "4",
+                                          "5",
+                                          "6"
+                                      ],
+                        "expEn":  "The opposite pairs on a standard die are 1–6, 2–5 and 3–4. Therefore, 4 is opposite 3."
+                    },
+    "orig-am-021":  {
+                        "en":  "A large triangle is divided from its apex to its base by lines into 4 equal sections. How many triangles are formed in total?",
+                        "optionsEn":  [
+                                          "4",
+                                          "8",
+                                          "10",
+                                          "12"
+                                      ],
+                        "expEn":  "For n sections, the total is n(n + 1)/2. With n = 4: 4 × 5 ÷ 2 = 10 triangles."
+                    },
+    "orig-am-022":  {
+                        "en":  "What is the next term in the sequence A2, C4, E6, G8, __?",
+                        "optionsEn":  [
+                                          "H9",
+                                          "I10",
+                                          "J10",
+                                          "I9"
+                                      ],
+                        "expEn":  "The letters advance by two (A, C, E, G, I) and the numbers also advance by two (2, 4, 6, 8, 10). The next term is I10."
+                    },
+    "orig-am-023":  {
+                        "en":  "What is the next number in the sequence 2, 6, 12, 20, 30, __?",
+                        "optionsEn":  [
+                                          "36",
+                                          "40",
+                                          "42",
+                                          "44"
+                                      ],
+                        "expEn":  "The differences are +4, +6, +8, +10, then +12. So the next number is 30 + 12 = 42."
+                    },
+    "orig-am-024":  {
+                        "en":  "What is the next number in the sequence 1, 8, 27, 64, __?",
+                        "optionsEn":  [
+                                          "100",
+                                          "125",
+                                          "144",
+                                          "216"
+                                      ],
+                        "expEn":  "These are cubes of consecutive whole numbers: 1³, 2³, 3³, 4³. The next is 5³ = 125."
+                    },
+    "orig-am-025":  {
+                        "en":  "What is the next pair in the letter sequence AZ, BY, CX, DW, __?",
+                        "optionsEn":  [
+                                          "EU",
+                                          "EV",
+                                          "FU",
+                                          "FV"
+                                      ],
+                        "expEn":  "The first letters move forward A, B, C, D, E; the second move backward Z, Y, X, W, V. The next pair is EV."
+                    },
+    "orig-am-026":  {
+                        "en":  "Evaluate: 48 ÷ 6 + 5 × 2 = ?",
+                        "optionsEn":  [
+                                          "18",
+                                          "26",
+                                          "21",
+                                          "13"
+                                      ],
+                        "expEn":  "Divide and multiply first: 48 ÷ 6 = 8 and 5 × 2 = 10. Then 8 + 10 = 18."
+                    },
+    "orig-am-027":  {
+                        "en":  "What is the highest common factor (HCF) of 24 and 36?",
+                        "optionsEn":  [
+                                          "6",
+                                          "12",
+                                          "18",
+                                          "72"
+                                      ],
+                        "expEn":  "24 = 2 × 2 × 2 × 3 and 36 = 2 × 2 × 3 × 3. Their greatest common factor is 2 × 2 × 3 = 12."
+                    },
+    "orig-am-028":  {
+                        "en":  "The ratio of boys to girls in a class is 3:5. If there are 40 students in total, how many are boys?",
+                        "optionsEn":  [
+                                          "15",
+                                          "20",
+                                          "24",
+                                          "25"
+                                      ],
+                        "expEn":  "There are 3 + 5 = 8 ratio parts. Each part is 40 ÷ 8 = 5, so the number of boys is 3 × 5 = 15."
+                    },
+    "orig-am-029":  {
+                        "en":  "What is the next number in the sequence 3, 7, 11, 15, __?",
+                        "optionsEn":  [
+                                          "17",
+                                          "18",
+                                          "19",
+                                          "20"
+                                      ],
+                        "expEn":  "The sequence increases by 4 each time, so the next number is 15 + 4 = 19."
+                    }
+}

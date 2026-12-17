@@ -1,0 +1,100 @@
+{
+  "GE-U1-01": {
+    "summary": "Build accurate sentences by identifying word roles and applying tense, agreement, voice, sentence patterns and punctuation.",
+    "points": [
+      "Match the verb to its subject: singular subjects take singular verbs in the present simple.",
+      "Use the tense that fits the time reference; since/for often accompanies the present perfect for continuing states.",
+      "Use active voice when the subject performs the action; passive voice when the receiver is in focus.",
+      "A simple sentence has one independent clause; compound sentences join independent clauses; complex sentences include a dependent clause.",
+      "Reported speech usually shifts tense back when the reporting verb is in the past."
+    ],
+    "examples": [
+      "Neither of the answers is correct.",
+      "They have lived here since 2020.",
+      "The clerk filed the form. → The form was filed by the clerk."
+    ],
+    "tip": "Read the whole sentence before choosing; check subject–verb agreement and time words first."
+  },
+  "GE-U2-01": {
+    "summary": "Grow vocabulary through meaning, spelling, word forms and usage in context.",
+    "points": [
+      "Use context to distinguish synonyms, antonyms and homonyms.",
+      "Learn common collocations as word pairs, such as heavy rain and make a decision.",
+      "Phrasal verbs change meaning when a particle is added: give up means stop trying.",
+      "Check spelling and word class before filling a blank.",
+      "British and American forms may differ while retaining the same meaning."
+    ],
+    "examples": [
+      "rapid = swift; scarce ≠ plentiful; a person who speaks many languages = polyglot.",
+      "The team made a decision after the meeting."
+    ],
+    "tip": "For idioms, choose the established meaning, not a literal reading."
+  },
+  "GE-U3-01": {
+    "summary": "Arrange ideas in a clear order and choose suitable forms for formal and informal writing.",
+    "points": [
+      "A formal letter includes sender/recipient details, date, subject, salutation, concise body and a suitable closing.",
+      "Jumbled sentences often begin with a person, place or topic, then add references and consequences.",
+      "A query asks for specific information politely and clearly.",
+      "Use linking words to show contrast, cause, sequence or conclusion."
+    ],
+    "examples": [
+      "Although it was raining, the match continued.",
+      "Could you please confirm the date of the interview?"
+    ],
+    "tip": "In sentence ordering, track pronouns and connectors to find which sentence must come first."
+  },
+  "GE-U4-01": {
+    "summary": "Understand practical administrative and official terms used in routine correspondence.",
+    "points": [
+      "An agenda lists matters planned for a meeting.",
+      "Minutes record decisions and actions taken at a meeting.",
+      "A memorandum communicates an internal official message.",
+      "A circular shares the same instruction with several recipients.",
+      "An enclosure is a document sent along with a letter."
+    ],
+    "examples": [
+      "Please find the certificates enclosed.",
+      "The meeting agenda was circulated in advance."
+    ],
+    "tip": "Distinguish a notice (announces information) from minutes (records what happened)."
+  },
+  "GE-U5-01": {
+    "summary": "Read short passages carefully, identify facts, infer meaning and select the best-supported response.",
+    "points": [
+      "Separate facts stated in the passage from assumptions.",
+      "Use pronoun references and sequence words to follow the argument.",
+      "An inference must be supported by clues in the text.",
+      "For strong/weak questions, test whether the statement directly follows from the passage."
+    ],
+    "examples": [
+      "If a passage says a library opened after a donation, do not infer that the donor manages it unless stated."
+    ],
+    "tip": "Read the question, then return to the relevant sentence; avoid answering from outside knowledge."
+  },
+  "GE-U6-01": {
+    "summary": "Annexure III lists a Translation unit (5 questions), but clause 6.2 also says there is no translation part in General English. This conflict has not been clarified by TNPSC.",
+    "points": [
+      "The unit is retained here because it appears in Annexure III.",
+      "Treat these as syllabus-listed practice only; the app does not claim TNPSC has resolved the contradictory wording.",
+      "Practice choosing accurate English meanings and sentence forms; check the latest official notice before relying on this component."
+    ],
+    "examples": [
+      "“விடாமுயற்சி” is closest in meaning to “perseverance”."
+    ],
+    "tip": "Confirm any later TNPSC clarification or corrigendum before treating these questions as an exam prediction."
+  },
+  "GE-U7-01": {
+    "summary": "Prepare the prescribed SSLC poems and prose through authorship, central ideas, genre and literary devices.",
+    "points": [
+      "Know the prescribed title–author pairs in Annexure III and the corresponding SSLC textbook lessons.",
+      "Identify common devices: simile compares using like/as; metaphor states an implied comparison; personification gives human qualities to non-human things.",
+      "For prose questions, distinguish narrator, character, setting and central idea.",
+      "Use the textbook wording and edition prescribed by the school syllabus."
+    ],
+    "examples": [
+      "“The Crocodile” is by Lewis Carroll; “A Poison Tree” is by William Blake."
+    ],
+    "tip": "Make a title–author revision list, then revisit each prescribed text in the SSLC textbook."
+  }
+}

@@ -1,0 +1,1024 @@
+{
+    "schemaVersion":  1,
+    "exam":  {
+                 "id":  "tnpsc-ccse-iv-2027",
+                 "notification":  "11/2026",
+                 "examDate":  "2027-01-10",
+                 "sourceStatus":  "verified",
+                 "sourceNote":  {
+                                    "ta":  "அறிவிப்பு 11/2026, Annexure III மற்றும் 6.1–6.3 அடிப்படையில் Code 496 பாடத்திட்டமும் தேர்வு முறையும் சரிபார்க்கப்பட்டன. நான்கு திறனறிவு விரிவாக்கங்கள் கூடுதல் பயிற்சிக்கானவை மட்டுமே.",
+                                    "en":  "Syllabus Code 496 and exam scheme verified against Notification 11/2026 Annexure III and clauses 6.1–6.3. Official core topic list matches the existing Code 496 content; four aptitude extensions are extra practice only."
+                                },
+                 "scheme":  {
+                                "questions":  200,
+                                "marks":  300,
+                                "durationMinutes":  180,
+                                "marksPerQuestion":  1.5,
+                                "partAQualifyingMarks":  60,
+                                "partAQualifyingPercent":  40,
+                                "minimumQualifyingMarksOverall":  90
+                            },
+                 "partLabelStatus":  "verified"
+             },
+    "subjects":  [
+                     {
+                         "id":  "TAMIL",
+                         "order":  1,
+                         "short":  "அ",
+                         "name":  {
+                                      "ta":  "தமிழ் தகுதி மற்றும் மதிப்பீட்டுத் தேர்வு",
+                                      "en":  "Tamil Eligibility-cum-Scoring Test"
+                                  },
+                         "questionCount":  100,
+                         "marks":  150,
+                         "units":  [
+                                       {
+                                           "id":  "tamil-u1",
+                                           "code":  "அலகு 1",
+                                           "title":  {
+                                                         "ta":  "இலக்கணம்",
+                                                         "en":  "Grammar"
+                                                     },
+                                           "questionCount":  25,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "TA-U1-01",
+                                                             "title":  {
+                                                                           "ta":  "எழுத்துகளைப் பிரித்தல், சேர்த்தல்",
+                                                                           "en":  "Split and join words"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-02",
+                                                             "title":  {
+                                                                           "ta":  "சந்திப்பிழை அறிதல்",
+                                                                           "en":  "Sandhi errors"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-03",
+                                                             "title":  {
+                                                                           "ta":  "குறில்–நெடில் வேறுபாடு",
+                                                                           "en":  "Short and long vowel distinction"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-04",
+                                                             "title":  {
+                                                                           "ta":  "லகர, ளகர, ழகர வேறுபாடு",
+                                                                           "en":  "ல, ள, ழ distinction"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-05",
+                                                             "title":  {
+                                                                           "ta":  "னகர, ணகர வேறுபாடு",
+                                                                           "en":  "ன, ண distinction"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-06",
+                                                             "title":  {
+                                                                           "ta":  "ரகர, றகர வேறுபாடு",
+                                                                           "en":  "ர, ற distinction"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-07",
+                                                             "title":  {
+                                                                           "ta":  "இன எழுத்துகள் அறிதல்",
+                                                                           "en":  "Identify homorganic letters"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-08",
+                                                             "title":  {
+                                                                           "ta":  "சுட்டெழுத்துகள், வினா எழுத்துகள்",
+                                                                           "en":  "Demonstrative and interrogative letters"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-09",
+                                                             "title":  {
+                                                                           "ta":  "ஒருமை–பன்மை அறிதல்",
+                                                                           "en":  "Singular and plural"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-10",
+                                                             "title":  {
+                                                                           "ta":  "பகுபதம், வினைமுற்று, வினையெச்சம், தொழிற்பெயர், பெயரெச்சம்",
+                                                                           "en":  "Root word, finite verb, verbal participle, verbal noun, adjectival participle"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-11",
+                                                             "title":  {
+                                                                           "ta":  "கூட்டுச்சொல், தமிழ்ச்சொல், எதிர்ச்சொல், வினைச்சொல்",
+                                                                           "en":  "Compound word, Tamil word, antonym, verb forms"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U1-12",
+                                                             "title":  {
+                                                                           "ta":  "எழுத்துப்பிழை, ஒற்றுப்பிழை; இரு வினைச்சொற்களின் வேறுபாடு",
+                                                                           "en":  "Orthographic \u0026 consonant-doubling errors; two verb forms"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "tamil-u2",
+                                           "code":  "அலகு 2",
+                                           "title":  {
+                                                         "ta":  "சொல்லகராதி",
+                                                         "en":  "Vocabulary"
+                                                     },
+                                           "questionCount":  15,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "TA-U2-01",
+                                                             "title":  {
+                                                                           "ta":  "எதிர்ச்சொல், ஓரெழுத்து ஒரு மொழி, பொருந்தாச் சொல், அகரவரிசை",
+                                                                           "en":  "Antonyms, one-letter words, odd word, alphabetical order"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U2-02",
+                                                             "title":  {
+                                                                           "ta":  "ஒருபொருள் பன்மொழி, இருபொருள், பேச்சு–எழுத்து வழக்கு, இணைச்சொல்",
+                                                                           "en":  "Synonyms, homonyms, spoken vs written, equivalent words"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U2-03",
+                                                             "title":  {
+                                                                           "ta":  "கோடிட்ட இடம் நிரப்புதல், பொருத்தமான பொருள் தேர்வு",
+                                                                           "en":  "Fill in the blanks \u0026 fitting meaning"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U2-04",
+                                                             "title":  {
+                                                                           "ta":  "ஊர்ப்பெயர் மரூஉ, பிழை திருத்தம், தூய தமிழ்ச்சொல்",
+                                                                           "en":  "Colloquial place names, error correction, pure Tamil words"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U2-05",
+                                                             "title":  {
+                                                                           "ta":  "சொற்களை இணைத்து புதிய சொல், இணைப்புச் சொல் பயன்பாடு",
+                                                                           "en":  "Word formation \u0026 connectors in context"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U2-06",
+                                                             "title":  {
+                                                                           "ta":  "பொருள் தரும் ஓரெழுத்து, ஒருசொல் பலபொருள்",
+                                                                           "en":  "Meaningful single letters \u0026 polysemous words"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "tamil-u3",
+                                           "code":  "அலகு 3",
+                                           "title":  {
+                                                         "ta":  "எழுதும் திறன்",
+                                                         "en":  "Writing Skills"
+                                                     },
+                                           "questionCount":  15,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "TA-U3-01",
+                                                             "title":  {
+                                                                           "ta":  "சொற்களை ஒழுங்குபடுத்தி வாக்கியம் அமைத்தல்; தொடர் வகைகள்",
+                                                                           "en":  "Sentence ordering \u0026 sentence types"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U3-02",
+                                                             "title":  {
+                                                                           "ta":  "செய்வினை, செயப்பாட்டு வினை; தன்வினை, பிறவினை; வழு திருத்தம்",
+                                                                           "en":  "Active/passive voice, intransitive/causative, agreement fixes"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U3-03",
+                                                             "title":  {
+                                                                           "ta":  "மரபுத் தமிழ்: திணை, பால், காலம், இளமைப்பெயர், ஒலிமரபு, வினைமரபு, தொகைமரபு",
+                                                                           "en":  "Traditional Tamil grammar \u0026 conventions"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U3-04",
+                                                             "title":  {
+                                                                           "ta":  "நிறுத்தற்குறிகள் (காற்புள்ளி, அரைப்புள்ளி, முற்றுப்புள்ளி முதலியன)",
+                                                                           "en":  "Punctuation marks"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "tamil-u4",
+                                           "code":  "அலகு 4",
+                                           "title":  {
+                                                         "ta":  "கலைச்சொற்கள்",
+                                                         "en":  "Technical Terms"
+                                                     },
+                                           "questionCount":  10,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "TA-U4-01",
+                                                             "title":  {
+                                                                           "ta":  "அறிவியல், கல்வி, மருத்துவம், சட்டம், புவியியல், தொழில்நுட்பம், IT கலைச்சொற்கள்",
+                                                                           "en":  "Cross-disciplinary Tamil technical \u0026 IT terms"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "tamil-u5",
+                                           "code":  "அலகு 5",
+                                           "title":  {
+                                                         "ta":  "வாசித்தல் – புரிதல்",
+                                                         "en":  "Reading Comprehension"
+                                                     },
+                                           "questionCount":  15,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "TA-U5-01",
+                                                             "title":  {
+                                                                           "ta":  "பத்தியிலிருந்து வினாக்களுக்கு விடை காணுதல்",
+                                                                           "en":  "Passage reading comprehension"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U5-02",
+                                                             "title":  {
+                                                                           "ta":  "செய்தித்தாள், தலையங்கம், அரசு செய்திகள், கட்டுரை வாசித்தல்",
+                                                                           "en":  "Newspapers, editorials, government news \u0026 essays"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U5-03",
+                                                             "title":  {
+                                                                           "ta":  "உவமைத்தொடர், மரபுத்தொடர், பழமொழி மற்றும் ஆவண உள்ளடக்கம்",
+                                                                           "en":  "Similes, idioms, proverbs \u0026 document understanding"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "tamil-u6",
+                                           "code":  "அலகு 6",
+                                           "title":  {
+                                                         "ta":  "எளிய மொழிபெயர்ப்பு",
+                                                         "en":  "Simple Translation"
+                                                     },
+                                           "questionCount":  5,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "TA-U6-01",
+                                                             "title":  {
+                                                                           "ta":  "ஆங்கிலம் மற்றும் பிறமொழிச் சொற்களுக்கு இணையான தமிழ்ச்சொற்கள்",
+                                                                           "en":  "Tamil equivalents for English \u0026 loan words"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U6-02",
+                                                             "title":  {
+                                                                           "ta":  "ஆவணத் தலைப்பு, கோப்பு, கடிதம், மனு மொழிபெயர்ப்பு",
+                                                                           "en":  "Translation of documents, files, letters \u0026 petitions"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "tamil-u7",
+                                           "code":  "அலகு 7",
+                                           "title":  {
+                                                         "ta":  "இலக்கியம், தமிழ் அறிஞர்கள் மற்றும் தமிழ்த்தொண்டு",
+                                                         "en":  "Literature, Tamil Scholars \u0026 Service"
+                                                     },
+                                           "questionCount":  15,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "TA-U7-01",
+                                                             "title":  {
+                                                                           "ta":  "திருக்குறள் (பாடத்திட்ட 20 அதிகாரங்கள், மேற்கோள்கள்)",
+                                                                           "en":  "Thirukkural (20 prescribed chapters \u0026 quotes)"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U7-02",
+                                                             "title":  {
+                                                                           "ta":  "அறநூல்கள்: நாலடியார், நான்மணிக்கடிகை, பழமொழி நானூறு, திரிகடுகம், ஏலாதி, ஔவையார்",
+                                                                           "en":  "Ethical literature \u0026 Avvaiyar poems"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U7-03",
+                                                             "title":  {
+                                                                           "ta":  "தமிழின் தொன்மை, சிறப்பு மற்றும் திராவிட மொழிகள்",
+                                                                           "en":  "Antiquity of Tamil \u0026 Dravidian languages"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U7-04",
+                                                             "title":  {
+                                                                           "ta":  "உ.வே.சா., தெ.பொ.மீ., சி.இலக்குவனார் தமிழ்ப்பணி",
+                                                                           "en":  "Tamil service by U.V.S., T.P.M. \u0026 C. Ilakkuvanar"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U7-05",
+                                                             "title":  {
+                                                                           "ta":  "தேவநேயப் பாவாணர், பெருஞ்சித்திரனார், ஜி.யு.போப், வீரமாமுனிவர்",
+                                                                           "en":  "Pavanar, Perunchithiranar, G.U. Pope \u0026 Veeramamunivar"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "TA-U7-06",
+                                                             "title":  {
+                                                                           "ta":  "பாரதிதாசன், கண்ணதாசன், வேலுநாச்சியார், பட்டுக்கோட்டை முதலிய தமிழ்ச் சான்றோர்",
+                                                                           "en":  "Pavendhar, Kannadasan, Velu Nachiyar \u0026 Tamil luminaries"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "GENERAL_STUDIES",
+                         "order":  2,
+                         "short":  "பொ",
+                         "name":  {
+                                      "ta":  "பொது அறிவு",
+                                      "en":  "General Studies"
+                                  },
+                         "questionCount":  75,
+                         "marks":  112.5,
+                         "units":  [
+                                       {
+                                           "id":  "gs-u1",
+                                           "code":  "அலகு 1",
+                                           "title":  {
+                                                         "ta":  "பொது அறிவியல்",
+                                                         "en":  "General Science"
+                                                     },
+                                           "questionCount":  5,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "GS-U1-01",
+                                                             "title":  {
+                                                                           "ta":  "பேரண்டத்தின் இயல்பு, இயற்பியல் அளவீடுகள், இயக்க விதிகள், விசை, அழுத்தம், ஆற்றல்",
+                                                                           "en":  "Universe, measurements, laws of motion, force, pressure, energy"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U1-02",
+                                                             "title":  {
+                                                                           "ta":  "இயந்திரவியல், மின்சாரம், காந்தவியல், ஒளி, ஒலி, வெப்பம், அணு இயற்பியல்",
+                                                                           "en":  "Everyday mechanics, electricity, magnetism, light, sound, heat \u0026 nuclear physics"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U1-03",
+                                                             "title":  {
+                                                                           "ta":  "தனிமங்கள், சேர்மங்கள், அமிலம்–காரம்–உப்பு, உரங்கள், உலோகவியல், உணவு கலப்படம்",
+                                                                           "en":  "Elements, compounds, acids/bases/salts, fertilizers, metallurgy \u0026 food adulteration"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U1-04",
+                                                             "title":  {
+                                                                           "ta":  "உயிரின வகைப்பாடு, பரிணாமம், மரபியல், உடலியல், ஊட்டச்சத்து, மனித நோய்கள்",
+                                                                           "en":  "Life science, classification, evolution, genetics, nutrition \u0026 human diseases"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U1-05",
+                                                             "title":  {
+                                                                           "ta":  "சுற்றுச்சூழல் அறிவியல் மற்றும் அண்மைக் கண்டுபிடிப்புகள்",
+                                                                           "en":  "Environmental science \u0026 recent inventions"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "gs-u2",
+                                           "code":  "அலகு 2",
+                                           "title":  {
+                                                         "ta":  "புவியியல்",
+                                                         "en":  "Geography"
+                                                     },
+                                           "questionCount":  5,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "GS-U2-01",
+                                                             "title":  {
+                                                                           "ta":  "பூமியின் அமைவிடம் மற்றும் இயற்கை அமைப்புகள்",
+                                                                           "en":  "Earth location \u0026 physical features"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U2-02",
+                                                             "title":  {
+                                                                           "ta":  "பருவமழை, மழைப்பொழிவு, வானிலை மற்றும் காலநிலை",
+                                                                           "en":  "Monsoon, rainfall, weather \u0026 climate"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U2-03",
+                                                             "title":  {
+                                                                           "ta":  "நீர்வளங்கள் மற்றும் ஆறுகள்",
+                                                                           "en":  "Water resources \u0026 rivers"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U2-04",
+                                                             "title":  {
+                                                                           "ta":  "மண், கனிமங்கள் மற்றும் இயற்கை வளங்கள்",
+                                                                           "en":  "Soil, minerals \u0026 natural resources"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U2-05",
+                                                             "title":  {
+                                                                           "ta":  "காடுகள், வனவிலங்குகள் மற்றும் வேளாண்மை முறைகள்",
+                                                                           "en":  "Forests, wildlife \u0026 agriculture patterns"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U2-06",
+                                                             "title":  {
+                                                                           "ta":  "போக்குவரத்து மற்றும் தகவல் தொடர்பு",
+                                                                           "en":  "Transport \u0026 communication"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U2-07",
+                                                             "title":  {
+                                                                           "ta":  "தமிழ்நாடு \u0026 இந்திய மக்கள்தொகை அடர்த்தி, பரவல்",
+                                                                           "en":  "Population density \u0026 distribution in TN and India"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U2-08",
+                                                             "title":  {
+                                                                           "ta":  "பேரிடர்கள் மற்றும் பேரிடர் மேலாண்மை",
+                                                                           "en":  "Calamities \u0026 disaster management"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U2-09",
+                                                             "title":  {
+                                                                           "ta":  "சுற்றுச்சூழல் மற்றும் காலநிலை மாற்றம்",
+                                                                           "en":  "Environment \u0026 climate change"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U2-10",
+                                                             "title":  {
+                                                                           "ta":  "புவியியல் முக்கிய இடங்கள் மற்றும் நடப்பு நிகழ்வுகள்",
+                                                                           "en":  "Geographical landmarks \u0026 current affairs"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "gs-u3",
+                                           "code":  "அலகு 3",
+                                           "title":  {
+                                                         "ta":  "இந்திய வரலாறு, பண்பாடு, தேசிய இயக்கம்",
+                                                         "en":  "Indian History, Culture \u0026 National Movement"
+                                                     },
+                                           "questionCount":  10,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "GS-U3-01",
+                                                             "title":  {
+                                                                           "ta":  "சிந்துவெளி நாகரிகம், குப்தர்கள், தில்லி சுல்தான்கள், முகலாயர்கள், மராத்தியர்கள், தென்னிந்திய வரலாறு",
+                                                                           "en":  "IVC, Guptas, Delhi Sultanate, Mughals, Marathas \u0026 South Indian history"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U3-02",
+                                                             "title":  {
+                                                                           "ta":  "தேசிய மறுமலர்ச்சி, தொடக்க எழுச்சிகள், இந்திய தேசிய காங்கிரஸ்",
+                                                                           "en":  "National Renaissance, early uprisings \u0026 INC"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U3-03",
+                                                             "title":  {
+                                                                           "ta":  "அம்பேத்கர், பகத்சிங், பாரதியார், வ.உ.சி., பெரியார், நேரு, காமராசர், காந்தி, ராஜாஜி, போஸ்",
+                                                                           "en":  "National \u0026 freedom movement leaders"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U3-04",
+                                                             "title":  {
+                                                                           "ta":  "தமிழ்நாட்டின் போராட்ட முறைகள் மற்றும் இயக்கங்கள்",
+                                                                           "en":  "Tamil Nadu modes of agitation \u0026 movements"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U3-05",
+                                                             "title":  {
+                                                                           "ta":  "இந்தியப் பண்பாடு, வேற்றுமையில் ஒற்றுமை, மதச்சார்பின்மை",
+                                                                           "en":  "Indian culture, unity in diversity \u0026 secularism"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "gs-u4",
+                                           "code":  "அலகு 4",
+                                           "title":  {
+                                                         "ta":  "இந்திய ஆட்சியியல்",
+                                                         "en":  "Indian Polity"
+                                                     },
+                                           "questionCount":  15,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "GS-U4-01",
+                                                             "title":  {
+                                                                           "ta":  "இந்திய அரசியலமைப்பு, முகவுரை மற்றும் சிறப்பம்சங்கள்",
+                                                                           "en":  "Constitution, Preamble \u0026 salient features"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U4-02",
+                                                             "title":  {
+                                                                           "ta":  "ஒன்றியம், மாநிலங்கள், யூனியன் பிரதேசங்கள் மற்றும் குடியுரிமை",
+                                                                           "en":  "Union, States, UTs \u0026 citizenship"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U4-03",
+                                                             "title":  {
+                                                                           "ta":  "அடிப்படை உரிமைகள், கடமைகள் மற்றும் வழிகாட்டு நெறிமுறைகள்",
+                                                                           "en":  "Fundamental Rights, Duties \u0026 DPSP"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U4-04",
+                                                             "title":  {
+                                                                           "ta":  "ஒன்றிய மற்றும் மாநில நிர்வாகம், சட்டமன்றங்கள்",
+                                                                           "en":  "Union \u0026 State executive and legislatures"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U4-05",
+                                                             "title":  {
+                                                                           "ta":  "உள்ளாட்சி அமைப்புகள் மற்றும் பஞ்சாயத்து ராஜ்",
+                                                                           "en":  "Local governments \u0026 Panchayat Raj"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U4-06",
+                                                             "title":  {
+                                                                           "ta":  "கூட்டாட்சி மற்றும் மத்திய–மாநில உறவுகள்",
+                                                                           "en":  "Federalism \u0026 Centre-State relations"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U4-07",
+                                                             "title":  {
+                                                                           "ta":  "தேர்தல், இந்திய நீதித்துறை மற்றும் சட்டத்தின் ஆட்சி",
+                                                                           "en":  "Elections, judiciary \u0026 rule of law"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U4-08",
+                                                             "title":  {
+                                                                           "ta":  "ஊழல் தடுப்பு, லோக்பால் மற்றும் லோக் ஆயுக்தா",
+                                                                           "en":  "Anti-corruption, Lokpal \u0026 Lokayukta"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U4-09",
+                                                             "title":  {
+                                                                           "ta":  "தகவல் அறியும் உரிமை, பெண்கள் மேம்பாடு, நுகர்வோர் பாதுகாப்பு, மனித உரிமைகள்",
+                                                                           "en":  "RTI, women\u0027s empowerment, consumer protection \u0026 human rights"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U4-10",
+                                                             "title":  {
+                                                                           "ta":  "அரசியல் கட்சிகள், அரசியல் அமைப்பு மற்றும் நடப்பு நிகழ்வுகள்",
+                                                                           "en":  "Political parties, systems \u0026 current affairs"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "gs-u5",
+                                           "code":  "அலகு 5",
+                                           "title":  {
+                                                         "ta":  "இந்தியப் பொருளாதாரம் மற்றும் தமிழ்நாடு வளர்ச்சி நிர்வாகம்",
+                                                         "en":  "Indian Economy \u0026 TN Development Administration"
+                                                     },
+                                           "questionCount":  20,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "GS-U5-01",
+                                                             "title":  {
+                                                                           "ta":  "இந்தியப் பொருளாதார இயல்பு, ஐந்தாண்டுத் திட்டங்கள், திட்டக்குழு, நிதி ஆயோக்",
+                                                                           "en":  "Indian economy, Five-Year Plans, Planning Commission \u0026 NITI Aayog"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U5-02",
+                                                             "title":  {
+                                                                           "ta":  "வருவாய் ஆதாரங்கள், RBI, நிதி ஆணையம், வளப்பகிர்வு, GST",
+                                                                           "en":  "Revenue sources, RBI, Finance Commission, resource sharing \u0026 GST"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U5-03",
+                                                             "title":  {
+                                                                           "ta":  "வேலைவாய்ப்பு உருவாக்கம், நிலச்சீர்திருத்தம், வேளாண்மை",
+                                                                           "en":  "Employment, land reforms \u0026 agriculture"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U5-04",
+                                                             "title":  {
+                                                                           "ta":  "தொழில் வளர்ச்சி மற்றும் கிராமப்புற நலத்திட்டங்கள்",
+                                                                           "en":  "Industrial growth \u0026 rural welfare programmes"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U5-05",
+                                                             "title":  {
+                                                                           "ta":  "சமூகப் பிரச்சினைகள்: மக்கள்தொகை, கல்வி, சுகாதாரம், வறுமை",
+                                                                           "en":  "Social problems: population, education, health, poverty"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U5-06",
+                                                             "title":  {
+                                                                           "ta":  "சமூக நீதி மற்றும் சமூக நல்லிணக்கம்",
+                                                                           "en":  "Social justice \u0026 social harmony"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U5-07",
+                                                             "title":  {
+                                                                           "ta":  "தமிழ்நாடு கல்வி, சுகாதார அமைப்புகள் மற்றும் பொருளாதார வளர்ச்சி",
+                                                                           "en":  "TN education, health systems \u0026 economic growth"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U5-08",
+                                                             "title":  {
+                                                                           "ta":  "அரசு நலத்திட்டங்கள் மற்றும் நடப்பு சமூக–பொருளாதார நிகழ்வுகள்",
+                                                                           "en":  "Welfare schemes \u0026 current socio-economic issues"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "gs-u6",
+                                           "code":  "அலகு 6",
+                                           "title":  {
+                                                         "ta":  "தமிழ்நாடு வரலாறு, பண்பாடு, பாரம்பரியம், சமூக–அரசியல் இயக்கங்கள்",
+                                                         "en":  "TN History, Culture, Heritage \u0026 Socio-Political Movements"
+                                                     },
+                                           "questionCount":  20,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "GS-U6-01",
+                                                             "title":  {
+                                                                           "ta":  "தமிழ்ச் சமூக வரலாறு மற்றும் தொல்லியல் கண்டுபிடிப்புகள்",
+                                                                           "en":  "Tamil society history \u0026 archaeological discoveries"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U6-02",
+                                                             "title":  {
+                                                                           "ta":  "சங்ககாலம் முதல் தற்காலம் வரையிலான தமிழ் இலக்கியம்",
+                                                                           "en":  "Tamil literature from Sangam age to contemporary times"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U6-03",
+                                                             "title":  {
+                                                                           "ta":  "திருக்குறள்: சமயச்சார்பற்ற தன்மை, உலகளாவிய மதிப்புகள், வாழ்வியல் பொருத்தம்",
+                                                                           "en":  "Thirukkural: secularism, universal values \u0026 socio-political relevance"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U6-04",
+                                                             "title":  {
+                                                                           "ta":  "இந்திய விடுதலைப் போரில் தமிழ்நாடு மற்றும் பெண்களின் பங்கு",
+                                                                           "en":  "TN\u0027s role in freedom struggle \u0026 women\u0027s contribution"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "GS-U6-05",
+                                                             "title":  {
+                                                                           "ta":  "சமூகச் சீர்திருத்தவாதிகள், சீர்திருத்த இயக்கங்கள், தமிழ்நாட்டின் சமூக மாற்றம்",
+                                                                           "en":  "Social reformers, movements \u0026 social transformation in TN"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         }
+                                                     ]
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "APTITUDE_MENTAL_ABILITY",
+                         "order":  3,
+                         "short":  "எண்",
+                         "name":  {
+                                      "ta":  "திறனறிவு மற்றும் மனத்திறன்",
+                                      "en":  "Aptitude \u0026 Mental Ability"
+                                  },
+                         "questionCount":  25,
+                         "marks":  37.5,
+                         "units":  [
+                                       {
+                                           "id":  "apt-u1",
+                                           "code":  "அலகு 1",
+                                           "title":  {
+                                                         "ta":  "கணிதத் திறனறிவு",
+                                                         "en":  "Aptitude"
+                                                     },
+                                           "questionCount":  15,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "AM-U1-01",
+                                                             "title":  {
+                                                                           "ta":  "எளிமைப்படுத்தல் (சுருக்குதல்)",
+                                                                           "en":  "Simplification"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-02",
+                                                             "title":  {
+                                                                           "ta":  "சதவீதம்",
+                                                                           "en":  "Percentage"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-03",
+                                                             "title":  {
+                                                                           "ta":  "மீப்பெரு பொதுவகுத்தி (HCF)",
+                                                                           "en":  "Highest Common Factor (HCF)"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-04",
+                                                             "title":  {
+                                                                           "ta":  "மீச்சிறு பொது மடங்கு (LCM)",
+                                                                           "en":  "Lowest Common Multiple (LCM)"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-05",
+                                                             "title":  {
+                                                                           "ta":  "விகிதம் மற்றும் விகிதாச்சாரம்",
+                                                                           "en":  "Ratio and proportion"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-06",
+                                                             "title":  {
+                                                                           "ta":  "தனிவட்டி",
+                                                                           "en":  "Simple interest"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-07",
+                                                             "title":  {
+                                                                           "ta":  "கூட்டுவட்டி",
+                                                                           "en":  "Compound interest"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-08",
+                                                             "title":  {
+                                                                           "ta":  "பரப்பளவு",
+                                                                           "en":  "Area"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-09",
+                                                             "title":  {
+                                                                           "ta":  "கனஅளவு",
+                                                                           "en":  "Volume"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-10",
+                                                             "title":  {
+                                                                           "ta":  "காலம் மற்றும் வேலை",
+                                                                           "en":  "Time and work"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-11",
+                                                             "title":  {
+                                                                           "ta":  "சராசரி (கூடுதல் பயிற்சி)",
+                                                                           "en":  "Average (Extra Practice)"
+                                                                       },
+                                                             "extraPractice":  true,
+                                                             "officialSyllabus":  false
+                                                         },
+                                                         {
+                                                             "id":  "AM-U1-12",
+                                                             "title":  {
+                                                                           "ta":  "காலம், தூரம் மற்றும் வேகம் (கூடுதல் பயிற்சி)",
+                                                                           "en":  "Time, Distance \u0026 Speed (Extra Practice)"
+                                                                       },
+                                                             "extraPractice":  true,
+                                                             "officialSyllabus":  false
+                                                         }
+                                                     ]
+                                       },
+                                       {
+                                           "id":  "apt-u2",
+                                           "code":  "அலகு 2",
+                                           "title":  {
+                                                         "ta":  "காரண அறிவு",
+                                                         "en":  "Reasoning"
+                                                     },
+                                           "questionCount":  10,
+                                           "verificationStatus":  "notification-11-2026-code-496",
+                                           "items":  [
+                                                         {
+                                                             "id":  "AM-U2-01",
+                                                             "title":  {
+                                                                           "ta":  "தருக்கக் காரண அறிவு",
+                                                                           "en":  "Logical reasoning"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U2-02",
+                                                             "title":  {
+                                                                           "ta":  "புதிர்கள்",
+                                                                           "en":  "Puzzles"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U2-03",
+                                                             "title":  {
+                                                                           "ta":  "பகடை",
+                                                                           "en":  "Dice"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U2-04",
+                                                             "title":  {
+                                                                           "ta":  "காட்சிக் காரண அறிவு",
+                                                                           "en":  "Visual reasoning"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U2-05",
+                                                             "title":  {
+                                                                           "ta":  "எழுத்து–எண் காரண அறிவு",
+                                                                           "en":  "Alphanumeric reasoning"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U2-06",
+                                                             "title":  {
+                                                                           "ta":  "எண் தொடர்கள்",
+                                                                           "en":  "Number series"
+                                                                       },
+                                                             "officialSyllabus":  true
+                                                         },
+                                                         {
+                                                             "id":  "AM-U2-07",
+                                                             "title":  {
+                                                                           "ta":  "எழுத்துத் தொடர்கள் (கூடுதல் பயிற்சி)",
+                                                                           "en":  "Letter series (Extra Practice)"
+                                                                       },
+                                                             "extraPractice":  true,
+                                                             "officialSyllabus":  false
+                                                         },
+                                                         {
+                                                             "id":  "AM-U2-08",
+                                                             "title":  {
+                                                                           "ta":  "வரைபடங்கள் மற்றும் வடிவங்கள் (கூடுதல் பயிற்சி)",
+                                                                           "en":  "Diagrams \u0026 patterns (Extra Practice)"
+                                                                       },
+                                                             "extraPractice":  true,
+                                                             "officialSyllabus":  false
+                                                         }
+                                                     ]
+                                       }
+                                   ]
+                     }
+                 ]
+}
