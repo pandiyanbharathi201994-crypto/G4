@@ -59,6 +59,12 @@ const UI_STRINGS = {
   const applyTheme = (dark) => {
     document.body.classList.toggle('dark-mode', dark);
     prefs.setTheme(dark ? 'dark' : 'light');
+    const themeBtn = document.getElementById('themeBtn');
+    if (themeBtn) {
+      themeBtn.textContent = dark ? '☀️' : '🌙';
+      themeBtn.title = dark ? 'ஒளி நிறத்திற்கு மாற்று' : 'இருள் நிறத்திற்கு மாற்று';
+      themeBtn.setAttribute('aria-label', themeBtn.title);
+    }
   };
   applyTheme(prefs.getTheme() === 'dark');
 
@@ -113,7 +119,7 @@ const UI_STRINGS = {
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname))) {
     window.addEventListener('load', async () => {
       try {
-        const reg = await navigator.serviceWorker.register('./service-worker.js?v=15', { scope: './' });
+        const reg = await navigator.serviceWorker.register('./service-worker.js?v=17', { scope: './' });
         const updateBanner = document.getElementById('updateBanner');
         const reloadAppBtn = document.getElementById('reloadAppBtn');
 
@@ -1177,5 +1183,7 @@ const UI_STRINGS = {
   updateSidebarStats();
   renderView();
 })();
+
+
 
 

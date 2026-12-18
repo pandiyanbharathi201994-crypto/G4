@@ -1,17 +1,17 @@
 ﻿'use strict';
 
 const PREFIX = 'tnpsc-g4-';
-const CACHE = `${PREFIX}shell-v15`;
+const CACHE = `${PREFIX}shell-v17`;
 
 const APP_FILES = [
   './',
   './index.html',
-  './styles.css?v=15',
-  './manifest.json?v=15',
+  './styles.css?v=17',
+  './manifest.json?v=17',
   './offline.html',
   './icons/icon-192.png',
   './icons/icon-512.png',
-  './app.js?v=15',
+  './app.js?v=17',
   './storage.js',
   './data.js',
   './quiz.js',
@@ -91,6 +91,8 @@ self.addEventListener('fetch', (event) => {
     }
   })());
 });
+
+
 
 
 
