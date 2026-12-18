@@ -752,6 +752,21 @@ export function createTestController({ data, state, toast, onStateChange, getLan
     });
   }
 
+  function launchSelectedQuestions(questionIds, count, title) {
+    const pool = shuffle(questionIds.map(id => data.questionMap.get(id)).filter(Boolean)).slice(0, count);
+    if (!pool.length) {
+      toast('தேர்வுக்குத் தகுந்த வினாக்கள் இல்லை.');
+      return;
+    }
+    startSession({
+      mode: 'subject-exam',
+      title,
+      questions: pool,
+      durationSec: pool.length * 54,
+      instantFeedback: false
+    });
+  }
+
   function launchDailyQuiz() {
     startSession({
       mode: 'daily',
@@ -783,6 +798,7 @@ export function createTestController({ data, state, toast, onStateChange, getLan
     launchUnitQuiz,
     launchSubjectQuiz,
     launchSubjectExam,
+    launchSelectedQuestions,
     launchDailyQuiz,
     launchMockExam,
     pauseIfRunning() {

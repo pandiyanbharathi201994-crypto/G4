@@ -1,4 +1,4 @@
-import { loadAppData } from './data.js';
+﻿import { loadAppData } from './data.js';
 import {
   prefs,
   loadState,
@@ -113,7 +113,7 @@ const UI_STRINGS = {
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname))) {
     window.addEventListener('load', async () => {
       try {
-        const reg = await navigator.serviceWorker.register('./service-worker.js?v=13', { scope: './' });
+        const reg = await navigator.serviceWorker.register('./service-worker.js?v=15', { scope: './' });
         const updateBanner = document.getElementById('updateBanner');
         const reloadAppBtn = document.getElementById('reloadAppBtn');
 
@@ -156,8 +156,10 @@ const UI_STRINGS = {
   }
 
   let currentView = 'home';
+  let testSetup = null;
   const studyFilter = {
     subject: 'ALL',
+    unitIds: null,
     mode: 'all', // all | notes | qa
     status: 'all', // all | todo | revise | saved
     query: '',
@@ -167,6 +169,34 @@ const UI_STRINGS = {
   function getLabel(localizedObj) {
     if (!localizedObj) return '';
     return lang === 'en' ? (localizedObj.en || localizedObj.ta) : (localizedObj.ta || localizedObj.en);
+  }
+
+  function stopLessonAudio() {
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  }
+
+  function speakLesson(topic, lesson) {
+    if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
+      toast('இந்த browser-ல் குரல் வாசிப்பு வசதி இல்லை.');
+      return;
+    }
+    const isEnglishLesson = topic.subject.id === 'GENERAL_ENGLISH';
+    const speechLang = isEnglishLesson ? 'en-IN' : 'ta-IN';
+    const voices = window.speechSynthesis.getVoices();
+    const voice = voices.find(item => item.lang.toLowerCase() === speechLang.toLowerCase())
+      || voices.find(item => item.lang.toLowerCase().startsWith(isEnglishLesson ? 'en-' : 'ta-'));
+    if (!voice && !isEnglishLesson) {
+      toast('இந்த device-ல் Tamil voice இல்லை. Tamil text-to-speech voice-ஐ அமைப்புகளில் சேர்க்கவும்.');
+      return;
+    }
+    const lessonText = [topic.title.ta, lesson.summary, ...(lesson.points || []), ...(lesson.examples || []), lesson.tip]
+      .filter(Boolean).join('. ');
+    stopLessonAudio();
+    const utterance = new SpeechSynthesisUtterance(lessonText);
+    utterance.lang = speechLang;
+    utterance.rate = 0.9;
+    if (voice) utterance.voice = voice;
+    window.speechSynthesis.speak(utterance);
   }
 
   function updateSidebarStats() {
@@ -231,6 +261,7 @@ const UI_STRINGS = {
   function openLessonModal(topicId, mode = 'all') {
     const topic = data.topicMap.get(topicId);
     if (!topic) return;
+    stopLessonAudio();
     const topicQuestions = data.questions.filter(question => question.topicId === topicId).slice(0, 4);
     const lesson = data.lessons[topicId] || {
       summary: 'இந்தத் தலைப்பிற்கான பாடக் குறிப்புகள் விரைவில் சேர்க்கப்படும்.',
@@ -246,6 +277,8 @@ const UI_STRINGS = {
     const rev = state.revised[topicId] || { count: 0, needsReview: false };
     const isStarred = Boolean(state.bookmarks[topicId]);
     const note = state.topicNotes[topicId] || '';
+    modalBackdrop.classList.toggle('notes-reader-open', mode === 'notes');
+    modalCard.dataset.readerMode = mode;
 
     modalCard.innerHTML = `
       <div class="modal-top">
@@ -263,6 +296,12 @@ const UI_STRINGS = {
 
       ${mode !== 'qa' ? `<div class="lesson-section">
         <p style="margin:0;font-weight:500;">${esc(lesson.summary)}</p>
+        <div class="lesson-audio-controls" aria-label="பாடத்தை குரலில் கேட்க">
+          <button class="btn btn-primary btn-sm" type="button" data-audio-action="play">🔊 ${topic.subject.id === 'GENERAL_ENGLISH' ? 'Listen to lesson' : 'கேட்டு படி'}</button>
+          <button class="btn btn-soft btn-sm" type="button" data-audio-action="pause">⏸ இடைநிறுத்து / தொடரு</button>
+          <button class="btn btn-soft btn-sm" type="button" data-audio-action="stop">⏹ நிறுத்து</button>
+        </div>
+        <small class="muted audio-availability-note">${topic.subject.id === 'GENERAL_ENGLISH' ? 'உங்கள் device-இன் English குரலைப் பயன்படுத்தும்.' : 'உங்கள் device-இல் Tamil text-to-speech குரல் இருக்க வேண்டும்.'}</small>
       </div>` : ''}
 
       ${mode !== 'notes' && topicQuestions.length ? `
@@ -328,6 +367,19 @@ const UI_STRINGS = {
     `;
 
     modalBackdrop.hidden = false;
+    modalCard.querySelector('#closeLessonBtn').textContent = mode === 'notes' ? '←' : '×';
+
+    modalCard.querySelectorAll('[data-audio-action]').forEach(button => {
+      button.addEventListener('click', () => {
+        if (button.dataset.audioAction === 'play') speakLesson(topic, lesson);
+        if (button.dataset.audioAction === 'pause' && 'speechSynthesis' in window) {
+          const speech = window.speechSynthesis;
+          if (speech.speaking && !speech.paused) speech.pause();
+          else if (speech.paused) speech.resume();
+        }
+        if (button.dataset.audioAction === 'stop') stopLessonAudio();
+      });
+    });
 
     modalCard.querySelectorAll('[data-reveal-answer]').forEach(button => {
       button.addEventListener('click', () => {
@@ -338,6 +390,7 @@ const UI_STRINGS = {
     });
 
     modalCard.querySelector('#closeLessonBtn').addEventListener('click', () => {
+      stopLessonAudio();
       modalBackdrop.hidden = true;
     });
 
@@ -403,120 +456,51 @@ const UI_STRINGS = {
   }
 
   modalBackdrop.addEventListener('click', e => {
-    if (e.target === modalBackdrop) modalBackdrop.hidden = true;
+    if (e.target === modalBackdrop) {
+      stopLessonAudio();
+      modalBackdrop.hidden = true;
+    }
   });
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && !modalBackdrop.hidden) modalBackdrop.hidden = true;
+    if (e.key === 'Escape' && !modalBackdrop.hidden) {
+      stopLessonAudio();
+      modalBackdrop.hidden = true;
+    }
   });
 
-  // View 1: Home; keep the syllabus hierarchy as Subject → Unit → Topic.
+  // View 1: Textbook-style library home. Keep the exam syllabus inside its study routes.
   function renderHome() {
-    const st = getStats();
     const streak = getStreakCount(state.activeDates);
-    const lastAttempt = state.attempts[0];
-    const todayFormatted = new Intl.DateTimeFormat('ta-IN', {
-      weekday: 'long', day: 'numeric', month: 'long'
-    }).format(new Date());
-
-    const subjectCards = data.syllabus.subjects.map(sub => {
-      const subTopics = sub.units.flatMap(u => u.items).filter(t => t.officialSyllabus !== false);
-      const done = subTopics.filter(t => Boolean(state.studied[t.id])).length;
-      const pct = subTopics.length ? Math.round((done * 100) / subTopics.length) : 0;
-      const badgeCls = sub.id === 'TAMIL' ? 'badge-ta' : (sub.id === 'GENERAL_STUDIES' ? 'badge-gs' : 'badge-am');
-      const qCount = (data.questionsBySubject[sub.id] || []).length;
-      return `
-        <button class="subject-card" data-open-sub="${esc(sub.id)}">
-          <div class="subject-top">
-            <span class="subject-badge ${badgeCls}">${esc(sub.short)}</span>
-            <div>
-              <strong>${esc(getLabel(sub.name))}</strong>
-              <small>${sub.questionCount} தேர்வு வினாக்கள் · ${sub.units.length} அலகுகள்</small>
-            </div>
-          </div>
-          <div class="progress-track"><span style="width:${pct}%"></span></div>
-          <div class="subject-foot">
-            <span>${done} / ${subTopics.length} தலைப்புகள் (${pct}%)</span>
-            <span>${qCount} பயிற்சி வினா →</span>
-          </div>
-        </button>
-      `;
-    }).join('');
+    const libraryBooks = [
+      { id: 'TAMIL', title: 'பொதுத்தமிழ்', cover: 'cover-tamil', icon: 'அ', sub: 'இலக்கணம் · இலக்கியம்' },
+      { id: 'GENERAL_STUDIES', title: 'அறிவியல்', cover: 'cover-science', icon: '⚛️', sub: 'அறிவியல் தலைப்புகள்' },
+      { id: 'GENERAL_STUDIES', title: 'சமூக அறிவியல்', cover: 'cover-society', icon: '🏛️', sub: 'வரலாறு · புவியியல் · குடிமையியல்' },
+      { id: 'APTITUDE_MENTAL_ABILITY', title: 'கணிதம்', cover: 'cover-maths', icon: '∑', sub: 'கணிதத் திறனாய்வு' }
+    ];
+    const booksHtml = libraryBooks.map(book => `
+      <button class="library-card" data-open-sub="${book.id}" data-book-title="${esc(book.title)}" aria-label="${esc(book.title)} புத்தகத்தைத் திறக்க">
+        <span class="library-cover ${book.cover}">${book.icon}<small>${esc(book.title)}</small></span>
+        <strong>${esc(book.title)}</strong><span class="library-book-sub">${esc(book.sub)}</span>
+      </button>`).join('');
 
     mainEl.innerHTML = `
-      <section class="hero">
-        <div class="hero-copy">
-          <span class="eyebrow">${esc(todayFormatted)} · TNPSC CCSE-IV</span>
-          <h1>தினமும் படித்து, உடனே தேர்வு எழுதிப் பாருங்கள்</h1>
-          <p>இன்று ஒரு தலைப்பை முடித்து, 20 வினாக்கள் பயிற்சி செய்யுங்கள். உங்கள் படிப்பு முன்னேற்றம் இந்தச் சாதனத்தில் சேமிக்கப்படும்; இணையமில்லாமலும் தொடரலாம்.</p>
-          <div class="hero-actions">
-            <button class="btn btn-white" id="heroResumeStudy">📖 இன்று படிக்க: ${esc(getLabel(st.nextTopic.title))}</button>
-            <button class="btn btn-glass" id="heroDailyQuiz">📝 இன்றைய 20 வினா தேர்வு</button>
-            <button class="btn btn-glass" id="heroMockExam">⏱ 200-வினா மாதிரித் தேர்வு</button>
-          </div>
-        </div>
-        <div class="ring-box" style="--pct:${st.pct}">
-          <div class="ring-inner">
-            <strong>${st.pct}%</strong>
-            <small>பாட நிறைவு</small>
-          </div>
-        </div>
-      </section>
-
-      <section class="stats-grid">
-        <div class="stat-tile">
-          <small>படிப்புத் தொடர்ச்சி (Streak)</small>
-          <strong>${streak} நாள்</strong>
-          <span class="sub">${studiedToday(state) ? 'இன்று படித்தீர்கள் ✓' : 'இன்று இன்னும் தொடங்கவில்லை'}</span>
-        </div>
-        <div class="stat-tile">
-          <small>முடித்த தலைப்புகள்</small>
-          <strong>${st.studiedCount} / ${st.totalTopics}</strong>
-          <span class="sub">மீள்பார்வை தேவை: ${st.reviseCount}</span>
-        </div>
-        <div class="stat-tile">
-          <small>சமீபத்திய தேர்வு</small>
-          <strong>${lastAttempt ? `${lastAttempt.correct}/${lastAttempt.total}` : '—'}</strong>
-          <span class="sub">${lastAttempt ? `${lastAttempt.marks} மதிப்பெண்` : 'முதல் தேர்வை எழுதுங்கள்'}</span>
-        </div>
-        <div class="stat-tile">
-          <small>தவறுகள் தொகுப்பு</small>
-          <strong>${st.mistakesCount} வினா</strong>
-          <span class="sub">${st.mistakesCount ? 'மறுபயிற்சிக்குத் தயார்' : 'தவறுகள் இல்லை ✓'}</span>
-        </div>
-      </section>
-
-      <section class="grid-3">
-        ${subjectCards}
-      </section>
-
-      <section class="english-route-promo">
-        <div><span class="badge badge-blue">தகுதியுள்ள தேர்வர்களுக்கு மட்டும்</span><h2>General English வழியும் இங்கே</h2><p>அதிகாரப்பூர்வ மாற்றுத் தேர்வு syllabus, பாடக் குறிப்புகள், பயிற்சி வினாக்கள் மற்றும் முழு mock தேர்வு.</p></div>
-        <button class="btn btn-soft" id="openEnglishStudy">Syllabus பார்க்க →</button>
-      </section>
-
-      <section class="home-library">
+      <section class="home-library home-library-front">
+        <div class="home-library-heading"><span class="eyebrow">TNPSC GROUP IV · கற்றல் மையம்</span><h1>படிக்கவும் · பயிற்சி செய்யவும் · தேர்வெழுதவும்</h1><p>உங்கள் பாடத்தைத் தேர்ந்தெடுத்து, குறிப்புகள் முதல் தேர்வு வரை படிப்படியாகச் செல்லுங்கள்.</p></div>
         <h2>விரைவான அணுகல்</h2>
         <div class="service-links">
           <button class="service-banner jobs" id="homeStudyShortcut" type="button"><span>தினசரி படிப்பு</span><strong>குறிப்புகள் &amp; கேள்வி–பதில்</strong></button>
           <button class="service-banner matrimony" id="homeExamShortcut" type="button"><span>Group IV தேர்வு</span><strong>பயிற்சி &amp; மாதிரித் தேர்வுகள்</strong></button>
         </div>
-        <div class="library-title"><h2>அறிவுக் களஞ்சியம்</h2><span aria-hidden="true">→</span></div>
+        <div class="library-title"><div><h2>பாடப்புத்தகங்கள்</h2><p class="muted">பாடத்தைத் தேர்ந்தெடுத்தால் குறிப்புகள், கேள்வி–பதில், பயிற்சி, தேர்வு விருப்பங்கள் வரும்.</p></div><span aria-hidden="true">→</span></div>
         <div class="library-grid">
-          <button class="library-card" data-open-sub="TAMIL"><span class="library-cover cover-tamil">பொதுத்தமிழ்</span><strong>பொதுத்தமிழ்</strong></button>
-          <button class="library-card" data-open-sub="GENERAL_STUDIES"><span class="library-cover cover-science">🫀<small>அறிவியல்</small></span><strong>அறிவியல்</strong></button>
-          <button class="library-card" data-open-sub="GENERAL_STUDIES"><span class="library-cover cover-society">🏇<small>சமூக அறிவியல்</small></span><strong>சமூக அறிவியல்</strong></button>
-          <button class="library-card" data-open-sub="APTITUDE_MENTAL_ABILITY"><span class="library-cover cover-maths">∑<small>கணிதம் திறனாய்வு</small></span><strong>கணிதம்</strong></button>
+          ${booksHtml}
         </div>
         <div class="home-streak">
-          <h2>YOUR STREAK</h2>
-          <div class="home-streak-panel"><strong>${streak}</strong><span>day streak!</span><button class="btn btn-soft" id="shareStreakBtn">↗ Share</button></div>
+          <h2>உங்கள் படிப்புத் தொடர்ச்சி</h2>
+          <div class="home-streak-panel"><strong>${streak}</strong><span>நாள் தொடர்ந்து படிப்பு</span><button class="btn btn-soft" id="shareStreakBtn">↗ பகிர்</button></div>
         </div>
+        <div class="notice"><strong>Group IV syllabus:</strong> ${esc(data.syllabus.exam.sourceNote[lang] || data.syllabus.exam.sourceNote.ta)} மேலும் பயிற்சி வினாக்கள் அனைத்தும் Original Exam-Pattern Practice Questions; முந்தைய ஆண்டு வினாத்தாள் எனக் கூறப்படவில்லை.</div>
       </section>
-
-      <div class="notice">
-        <strong>பாடத்திட்டம் &amp; வினா குறிப்பு:</strong> ${esc(data.syllabus.exam.sourceNote[lang] || data.syllabus.exam.sourceNote.ta)}
-        மேலும் பயிற்சி வினாக்கள் அனைத்தும் Original Exam-Pattern Practice Questions (முந்தைய ஆண்டு வினாத்தாள் என உரிமை கோரப்படாதவை).
-      </div>
     `;
 
     mainEl.querySelector('#shareStreakBtn')?.addEventListener('click', async () => {
@@ -531,34 +515,18 @@ const UI_STRINGS = {
 
     mainEl.querySelector('#homeStudyShortcut')?.addEventListener('click', () => {
       studyFilter.subject = 'ALL';
+      studyFilter.unitIds = null;
       studyFilter.mode = 'notes';
       navigate('study');
     });
     mainEl.querySelector('#homeExamShortcut')?.addEventListener('click', () => navigate('test'));
 
-    mainEl.querySelector('#heroResumeStudy').addEventListener('click', () => {
-      openLessonModal(st.nextTopic.id);
-    });
-    mainEl.querySelector('#heroDailyQuiz').addEventListener('click', () => {
-      setNavActive('test');
-      renderView();
-      testCtrl.launchDailyQuiz();
-    });
-    mainEl.querySelector('#heroMockExam').addEventListener('click', () => {
-      setNavActive('test');
-      renderView();
-      testCtrl.launchMockExam();
-    });
     mainEl.querySelectorAll('[data-open-sub]').forEach(btn => {
-      btn.addEventListener('click', () => showSubjectOptions(btn.dataset.openSub));
-    });
-    mainEl.querySelector('#openEnglishStudy').addEventListener('click', () => {
-      studyFilter.subject = 'GENERAL_ENGLISH';
-      navigate('study');
+      btn.addEventListener('click', () => showSubjectOptions(btn.dataset.openSub, btn.dataset.bookTitle));
     });
   }
 
-  function showSubjectOptions(subjectId) {
+  function showSubjectOptions(subjectId, bookTitle = '') {
     const subject = data.studySubjects.find(item => item.id === subjectId);
     if (!subject) return;
     document.querySelector('#subjectOptionsSheet')?.remove();
@@ -568,7 +536,7 @@ const UI_STRINGS = {
     sheet.innerHTML = `
       <section class="subject-sheet" role="dialog" aria-modal="true" aria-labelledby="subjectSheetTitle">
         <div class="sheet-handle" aria-hidden="true"></div>
-        <h2 id="subjectSheetTitle">${esc(subject.name.ta)}</h2>
+        <h2 id="subjectSheetTitle">${esc(bookTitle || subject.name.ta)}</h2>
         <div class="subject-options-grid">
           <button class="subject-option notes-option" data-option="notes"><span aria-hidden="true">📋</span><strong>குறிப்புகள்</strong></button>
           <button class="subject-option qa-option" data-option="qa"><span aria-hidden="true">💬</span><strong>கேள்வி / பதில்</strong></button>
@@ -577,8 +545,16 @@ const UI_STRINGS = {
         </div>
       </section>`;
     document.body.append(sheet);
+    const subjectUnits = subject.units || [];
+    const bookUnits = subjectId === 'GENERAL_STUDIES' && bookTitle === 'அறிவியல்'
+      ? subjectUnits.filter(unit => unit.id.includes('u1'))
+      : subjectId === 'GENERAL_STUDIES' && bookTitle === 'சமூக அறிவியல்'
+        ? subjectUnits.filter(unit => !unit.id.includes('u1'))
+        : subjectUnits;
+    const bookUnitIds = new Set(bookUnits.map(unit => unit.id));
     const openStudy = mode => {
       studyFilter.subject = subjectId;
+      studyFilter.unitIds = bookUnitIds;
       studyFilter.mode = mode;
       sheet.remove();
       navigate('study');
@@ -590,19 +566,22 @@ const UI_STRINGS = {
       if (kind === 'notes' || kind === 'qa') return openStudy(kind);
       if (kind === 'exam') {
         sheet.remove();
+        testSetup = { subjectId, bookTitle: bookTitle || subject.name.ta, unitIds: bookUnits.map(unit => unit.id), selectedUnitIds: new Set(bookUnitIds) };
         setNavActive('test');
+        currentView = 'testSetup';
         renderView();
-        testCtrl.launchSubjectExam(subjectId);
         return;
       }
       sheet.remove();
-      showPracticeCount(subjectId, subject.name.ta);
+      showPracticeCount(subjectId, bookTitle || subject.name.ta, [...bookUnitIds]);
     }));
   }
 
-  function showPracticeCount(subjectId, subjectName) {
+  function showPracticeCount(subjectId, subjectName, unitIds = []) {
     document.querySelector('#practiceCountSheet')?.remove();
-    const pool = data.questionsBySubject[subjectId] || [];
+    const pool = (data.questionsBySubject[subjectId] || []).filter(question => !unitIds.length || unitIds.includes(question.unitId));
+    const practiceCounts = [10, 20, 50, 70].filter(count => count < pool.length);
+    if (pool.length && !practiceCounts.includes(pool.length)) practiceCounts.push(pool.length);
     const sheet = document.createElement('div');
     sheet.id = 'practiceCountSheet';
     sheet.className = 'subject-sheet-backdrop';
@@ -611,8 +590,8 @@ const UI_STRINGS = {
         <div class="sheet-handle" aria-hidden="true"></div>
         <h2 id="practiceCountTitle">${esc(subjectName)} · பயிற்சி</h2>
         <p class="muted">எத்தனை கேள்விகள் பயிற்சி செய்ய விரும்புகிறீர்கள்?</p>
-        <div class="practice-count-options">${[20, 50, 70].map(count => `<button class="practice-count-button" data-practice-count="${count}" ${pool.length < count ? 'disabled' : ''}><strong>${count}</strong><span>கேள்விகள்</span></button>`).join('')}</div>
-        ${pool.length < 20 ? '<p class="muted">இந்தப் பாடத்தில் தற்போது போதுமான பயிற்சி வினாக்கள் இல்லை.</p>' : ''}
+        <div class="practice-count-options">${practiceCounts.map(count => `<button class="practice-count-button" data-practice-count="${count}"><strong>${count}</strong><span>கேள்விகள்</span></button>`).join('')}</div>
+        ${!pool.length ? '<p class="muted">இந்தப் பாடத்தில் பயிற்சி வினாக்கள் இன்னும் சேர்க்கப்படவில்லை.</p>' : ''}
       </section>`;
     document.body.append(sheet);
     sheet.addEventListener('click', event => { if (event.target === sheet) sheet.remove(); });
@@ -621,7 +600,7 @@ const UI_STRINGS = {
       sheet.remove();
       setNavActive('test');
       renderView();
-      testCtrl.launchSubjectQuiz(subjectId, count);
+      testCtrl.launchSelectedQuestions(pool.map(question => question.id), count, `${subjectName} · ${count} கேள்விகள் · பயிற்சி`);
     }));
   }
 
@@ -629,9 +608,37 @@ const UI_STRINGS = {
   function renderStudy() {
     const subjects = data.studySubjects.filter(s => studyFilter.subject === 'ALL' || s.id === studyFilter.subject);
     const q = studyFilter.query.trim().toLocaleLowerCase();
+    const subjectIds = new Set(subjects.map(subject => subject.id));
+    const qaQuestions = studyFilter.mode === 'qa'
+      ? data.questions.filter(question => subjectIds.has(question.subjectId)
+        && (!studyFilter.unitIds || studyFilter.unitIds.has(question.unitId))
+        && (!q || `${question.q} ${question.en || ''} ${question.ta || ''}`.toLocaleLowerCase().includes(q)))
+      : [];
+    const qaHtml = qaQuestions.map((question, index) => {
+      const questionText = lang === 'en' ? (question.en || question.q) : (question.ta || question.q);
+      const answerText = lang === 'en'
+        ? (question.optionsEn?.[question.a] || question.o[question.a])
+        : (question.optionsTa?.[question.a] || question.o[question.a]);
+      const explanation = lang === 'en' ? (question.expEn || question.exp) : (question.expTa || question.exp);
+      const unit = data.unitMap.get(question.unitId);
+      return `<article class="qa-feed-card">
+        <div class="qa-feed-meta"><span>${esc(lang === 'en' ? (unit?.subject?.name?.en || question.subjectId) : (unit?.subject?.name?.ta || question.subjectId))}</span><span>Q${index + 1}</span></div>
+        ${question.passage ? `<div class="reading-passage">${esc(question.passage)}</div>` : ''}
+        <h3>${index + 1}. ${esc(questionText)}</h3>
+        <div class="qa-feed-answer"><span aria-hidden="true">✓</span><strong>${esc(answerText)}</strong></div>
+        <button class="qa-options-toggle" type="button" data-show-qa-options="${index}" aria-expanded="false">${lang === 'en' ? 'Show all options' : 'அனைத்து விடைகளையும் காண்க'} <span aria-hidden="true">⌄</span></button>
+        <div class="qa-feed-options" data-qa-options="${index}" hidden>
+          ${question.o.map((option, optionIndex) => {
+            const label = lang === 'en' ? (question.optionsEn?.[optionIndex] || option) : (question.optionsTa?.[optionIndex] || option);
+            return `<div class="qa-feed-option ${optionIndex === question.a ? 'is-correct' : ''}"><span>${String.fromCharCode(65 + optionIndex)}</span>${esc(label)}${optionIndex === question.a ? '<b>✓</b>' : ''}</div>`;
+          }).join('')}
+          ${explanation ? `<p class="qa-feed-explanation"><strong>${lang === 'en' ? 'Explanation:' : 'விளக்கம்:'}</strong> ${esc(explanation)}</p>` : ''}
+        </div>
+      </article>`;
+    }).join('');
 
     const unitsHtml = subjects.flatMap(sub =>
-      sub.units.map(unit => {
+      sub.units.filter(unit => !studyFilter.unitIds || studyFilter.unitIds.has(unit.id)).map(unit => {
         const filteredItems = unit.items.filter(item => {
           if (studyFilter.mode === 'qa' && !data.questions.some(question => question.topicId === item.id)) return false;
           const isStudied = Boolean(state.studied[item.id]);
@@ -735,12 +742,15 @@ const UI_STRINGS = {
       </div>
 
       ${studyFilter.subject === 'GENERAL_ENGLISH' ? `<div class="notice"><strong>தகுதியுள்ள தேர்வர்களுக்கான மாற்று வழி.</strong> Board/University-ல் English மட்டும் படித்த மாற்றுத்திறனாளி candidates (disability percentage எதுவாக இருந்தாலும்) தேவையான விவரங்களையும் சான்றிதழையும் சமர்ப்பித்தால் இதைத் தேர்வு செய்யலாம். <a href="https://tnpsc.gov.in/document/english/group_english.pdf" target="_blank" rel="noopener">அதிகாரப்பூர்வ notification பார்க்கவும்</a>.</div>` : ''}
-      ${unitsHtml || '<div class="card"><p class="muted">தேடிய தலைப்புகள் கிடைக்கவில்லை.</p></div>'}
+      ${studyFilter.mode === 'qa'
+        ? `<section class="qa-feed" aria-label="கேள்வி மற்றும் பதில்கள்">${qaHtml || '<div class="card"><p class="muted">இந்தப் பாடத்தில் கேள்வி/பதில் இல்லை.</p></div>'}</section>`
+        : (unitsHtml || '<div class="card"><p class="muted">தேடிய தலைப்புகள் கிடைக்கவில்லை.</p></div>')}
     `;
 
     mainEl.querySelectorAll('[data-subtab]').forEach(btn => {
       btn.addEventListener('click', () => {
         studyFilter.subject = btn.dataset.subtab;
+        studyFilter.unitIds = null;
         renderStudy();
       });
     });
@@ -749,6 +759,19 @@ const UI_STRINGS = {
       btn.addEventListener('click', () => {
         studyFilter.mode = btn.dataset.studyMode;
         renderStudy();
+      });
+    });
+
+    mainEl.querySelectorAll('[data-show-qa-options]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const options = mainEl.querySelector(`[data-qa-options="${btn.dataset.showQaOptions}"]`);
+        if (!options) return;
+        options.hidden = !options.hidden;
+        btn.setAttribute('aria-expanded', String(!options.hidden));
+        btn.querySelector('span').textContent = options.hidden ? '⌄' : '⌃';
+        btn.firstChild.textContent = options.hidden
+          ? (lang === 'en' ? 'Show all options ' : 'அனைத்து விடைகளையும் காண்க ')
+          : (lang === 'en' ? 'Hide options ' : 'விடைகளை மறைக்க ');
       });
     });
 
@@ -818,6 +841,66 @@ const UI_STRINGS = {
   }
 
   // View 3: Test Center
+  function renderTestSetup() {
+    if (!testSetup) {
+      testSetup = { subjectId: 'TAMIL', bookTitle: 'பொதுத்தமிழ்', unitIds: data.studySubjects.find(s => s.id === 'TAMIL').units.map(unit => unit.id), selectedUnitIds: new Set() };
+    }
+    const subject = data.studySubjects.find(item => item.id === testSetup.subjectId);
+    const units = (subject?.units || []).filter(unit => testSetup.unitIds.includes(unit.id));
+    const counts = new Map(units.map(unit => [unit.id, data.questions.filter(question => question.subjectId === testSetup.subjectId && question.unitId === unit.id).length]));
+    const available = units.filter(unit => testSetup.selectedUnitIds.has(unit.id)).reduce((sum, unit) => sum + (counts.get(unit.id) || 0), 0);
+    const minCount = Math.min(10, Math.max(1, available));
+    const currentCount = Math.max(minCount, Math.min(testSetup.questionCount || minCount, available || minCount));
+    testSetup.questionCount = currentCount;
+
+    mainEl.innerHTML = `
+      <section class="test-setup-page">
+        <div class="test-setup-header"><button class="test-back-button" id="backTestSetupBtn" aria-label="முந்தைய பக்கம்">←</button><div><span class="eyebrow">TNPSC GROUP IV · தேர்வு அமைப்பு</span><h1>${esc(testSetup.bookTitle)}</h1></div></div>
+        <h2>பாடத்தலைப்புகள் தேர்வு</h2>
+        <p class="muted">தேர்வில் சேர்க்க வேண்டிய அலகுகளைத் தேர்ந்தெடுக்கவும். ஒவ்வொரு வினாவும் அதிகாரப்பூர்வ Group IV பாடத்தலைப்புடன் இணைக்கப்பட்டுள்ளது.</p>
+        <div class="test-unit-select-list">
+          ${units.map(unit => {
+            const checked = testSetup.selectedUnitIds.has(unit.id);
+            const count = counts.get(unit.id) || 0;
+            return `<label class="test-unit-select-row ${checked ? 'selected' : ''}">
+              <input type="checkbox" data-test-unit="${esc(unit.id)}" ${checked ? 'checked' : ''} ${count ? '' : 'disabled'}>
+              <span class="test-unit-select-copy"><strong>${esc(unit.code)} · ${esc(unit.title.ta)}</strong><small>கிடைக்கும் வினாக்கள்: ${count}</small></span>
+              <span class="test-unit-check" aria-hidden="true">${checked ? '✓' : ''}</span>
+            </label>`;
+          }).join('')}
+        </div>
+        <div class="test-count-control">
+          <label for="testQuestionCount">வினாக்கள் எண்ணிக்கை</label>
+          <strong id="testQuestionCountValue">${currentCount}</strong>
+          <input id="testQuestionCount" type="range" min="${minCount}" max="${Math.max(minCount, available)}" value="${currentCount}" ${available ? '' : 'disabled'}>
+          <div class="test-count-range"><span>${minCount}</span><span>${available}</span></div>
+        </div>
+        <button class="btn btn-primary test-start-button" id="startSelectedTestBtn" ${available ? '' : 'disabled'}>தேர்வு தொடங்கு</button>
+        <p class="test-setup-footnote">இந்தத் தேர்வு Group IV practice question bank-இலிருந்து உருவாக்கப்படும். விடை விளக்கங்கள் தேர்வு முடிவில் கிடைக்கும்.</p>
+      </section>`;
+
+    mainEl.querySelector('#backTestSetupBtn').addEventListener('click', () => navigate('home'));
+    mainEl.querySelectorAll('[data-test-unit]').forEach(input => input.addEventListener('change', () => {
+      if (input.checked) testSetup.selectedUnitIds.add(input.dataset.testUnit);
+      else testSetup.selectedUnitIds.delete(input.dataset.testUnit);
+      renderTestSetup();
+    }));
+    const countSlider = mainEl.querySelector('#testQuestionCount');
+    countSlider.addEventListener('input', () => {
+      testSetup.questionCount = Number(countSlider.value);
+      mainEl.querySelector('#testQuestionCountValue').textContent = countSlider.value;
+    });
+    mainEl.querySelector('#startSelectedTestBtn').addEventListener('click', () => {
+      const selectedIds = data.questions
+        .filter(question => question.subjectId === testSetup.subjectId && testSetup.selectedUnitIds.has(question.unitId))
+        .map(question => question.id);
+      setNavActive('test');
+      currentView = 'test';
+      renderView();
+      testCtrl.launchSelectedQuestions(selectedIds, testSetup.questionCount, `${testSetup.bookTitle} · அலகுத் தேர்வு`);
+    });
+  }
+
   function renderTest() {
     testCtrl.renderInto(mainEl);
   }
@@ -1064,6 +1147,7 @@ const UI_STRINGS = {
   function renderView() {
     if (currentView === 'home') renderHome();
     else if (currentView === 'study') renderStudy();
+    else if (currentView === 'testSetup') renderTestSetup();
     else if (currentView === 'test') renderTest();
     else if (currentView === 'planner') renderPlanner();
     else if (currentView === 'info') renderInfo();
@@ -1093,3 +1177,5 @@ const UI_STRINGS = {
   updateSidebarStats();
   renderView();
 })();
+
+
