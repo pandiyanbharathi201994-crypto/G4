@@ -119,7 +119,7 @@ const UI_STRINGS = {
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname))) {
     window.addEventListener('load', async () => {
       try {
-        const reg = await navigator.serviceWorker.register('./service-worker.js?v=17', { scope: './' });
+        const reg = await navigator.serviceWorker.register('./service-worker.js?v=18', { scope: './' });
         const updateBanner = document.getElementById('updateBanner');
         const reloadAppBtn = document.getElementById('reloadAppBtn');
 
@@ -1183,6 +1183,7 @@ const UI_STRINGS = {
   updateSidebarStats();
   renderView();
 })();
+
 
 
 

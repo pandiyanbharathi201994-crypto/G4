@@ -1015,9 +1015,11 @@ body.dark-mode .lesson-tip {
   background: #fdecec;
 }
 
-body.dark-mode .option-btn.selected { background: #1d3155; }
-body.dark-mode .option-btn.correct { background: #143a27; }
-body.dark-mode .option-btn.wrong { background: #461c1d; }
+body.dark-mode .option-btn.selected { background: #203b66; border-color: #7fa5ed; color: #f4f7ff; }
+body.dark-mode .option-btn.correct,
+body.dark-mode .option-btn.correct:disabled { background: #174d2d; border-color: #63c981; color: #f3fff6; opacity: 1; }
+body.dark-mode .option-btn.wrong,
+body.dark-mode .option-btn.wrong:disabled { background: #5a2429; border-color: #e77a7e; color: #fff5f5; opacity: 1; }
 
 .opt-key {
   width: 26px;
@@ -1623,6 +1625,20 @@ body.dark-mode .english-route-promo { background: linear-gradient(110deg, #172b3
 .lesson-audio-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .lesson-audio-controls .btn { min-height: 42px; }
 .audio-availability-note { display: block; margin-top: 8px; }
+body.dark-mode .qa-feed-option.is-correct { background: #174d2d; border-color: #63c981; color: #f3fff6; }
+body.dark-mode .qa-feed-option.is-correct > span { background: #0c3820; color: #f3fff6; }
+body.dark-mode .qa-feed-option.is-correct b { color: #a8f0bb; }
 @media (max-width: 560px) {
   .lesson-audio-controls .btn { flex: 1 1 auto; }
+  .topbar { gap: 6px; padding-inline: 10px; }
+  .mobile-brand { gap: 6px; min-width: 0; }
+  .mobile-brand strong { max-width: 88px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .9rem; }
+  .top-actions { gap: 4px; }
+  .top-actions .icon-btn { min-width: 38px; padding-inline: 7px; }
+  .pill-status { display: none; }
+}
+@media (max-width: 380px) {
+  .mobile-brand .brand-mark { width: 32px; height: 32px; }
+  .mobile-brand strong { max-width: 72px; }
+  .top-actions .icon-btn { min-width: 34px; padding-inline: 5px; }
 }
