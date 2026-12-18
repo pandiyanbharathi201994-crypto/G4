@@ -113,7 +113,7 @@ const UI_STRINGS = {
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname))) {
     window.addEventListener('load', async () => {
       try {
-        const reg = await navigator.serviceWorker.register('./service-worker.js?v=12', { scope: './' });
+        const reg = await navigator.serviceWorker.register('./service-worker.js?v=13', { scope: './' });
         const updateBanner = document.getElementById('updateBanner');
         const reloadAppBtn = document.getElementById('reloadAppBtn');
 
@@ -158,6 +158,7 @@ const UI_STRINGS = {
   let currentView = 'home';
   const studyFilter = {
     subject: 'ALL',
+    mode: 'all', // all | notes | qa
     status: 'all', // all | todo | revise | saved
     query: '',
     collapsedUnits: new Set()
@@ -227,9 +228,10 @@ const UI_STRINGS = {
   }
 
   // Lesson Reader Modal
-  function openLessonModal(topicId) {
+  function openLessonModal(topicId, mode = 'all') {
     const topic = data.topicMap.get(topicId);
     if (!topic) return;
+    const topicQuestions = data.questions.filter(question => question.topicId === topicId).slice(0, 4);
     const lesson = data.lessons[topicId] || {
       summary: 'இந்தத் தலைப்பிற்கான பாடக் குறிப்புகள் விரைவில் சேர்க்கப்படும்.',
       points: [],
@@ -259,11 +261,26 @@ const UI_STRINGS = {
         <button class="modal-close" id="closeLessonBtn" aria-label="மூடு">×</button>
       </div>
 
-      <div class="lesson-section">
+      ${mode !== 'qa' ? `<div class="lesson-section">
         <p style="margin:0;font-weight:500;">${esc(lesson.summary)}</p>
-      </div>
+      </div>` : ''}
 
-      ${lesson.points?.length ? `
+      ${mode !== 'notes' && topicQuestions.length ? `
+        <section class="lesson-qa-section">
+          <h3>கேள்வி – பதில் பயிற்சி</h3>
+          <p class="muted">முதலில் நீங்களே பதிலைத் தேர்ந்தெடுத்து, பிறகு சரிபாருங்கள்.</p>
+          ${topicQuestions.map((question, index) => `
+            <article class="lesson-qa-card">
+              <strong class="lesson-qa-question">${index + 1}. ${esc(question.q)}</strong>
+              <div class="lesson-qa-options">${question.o.map((choice, choiceIndex) => `<span>${String.fromCharCode(65 + choiceIndex)}. ${esc(choice)}</span>`).join('')}</div>
+              <button class="btn btn-soft btn-sm" data-reveal-answer="${index}">விடையைப் பார்க்க</button>
+              <div class="lesson-qa-answer" data-answer="${index}" hidden><strong>சரியான விடை: ${esc(question.o[question.a])}</strong>${question.exp ? `<p>${esc(question.exp)}</p>` : ''}</div>
+            </article>
+          `).join('')}
+        </section>
+      ` : ''}
+
+      ${mode !== 'qa' && lesson.points?.length ? `
         <div class="lesson-section">
           <h4>முக்கியப் பாடக் குறிப்புகள் (Key Points)</h4>
           <ul class="lesson-list">
@@ -272,7 +289,7 @@ const UI_STRINGS = {
         </div>
       ` : ''}
 
-      ${lesson.examples?.length ? `
+      ${mode !== 'qa' && lesson.examples?.length ? `
         <div class="lesson-section">
           <h4>உதாரணங்கள் &amp; சூத்திரங்கள் (Examples)</h4>
           <ul class="lesson-list">
@@ -281,7 +298,8 @@ const UI_STRINGS = {
         </div>
       ` : ''}
 
-      ${lesson.tip ? `<div class="lesson-tip"><strong>தேர்வுக் குறிப்பு:</strong> ${esc(lesson.tip)}</div>` : ''}
+      ${mode !== 'qa' && lesson.tip ? `<div class="lesson-tip"><strong>தேர்வுக் குறிப்பு:</strong> ${esc(lesson.tip)}</div>` : ''}
+      ${mode === 'qa' && !topicQuestions.length ? '<div class="notice">இந்தத் தலைப்புக்கான கேள்வி/பதில் இன்னும் சேர்க்கப்படவில்லை.</div>' : ''}
 
       <div class="lesson-section" style="margin-top:16px;">
         <h4>என் தனிப்பட்ட குறிப்பு (Personal Note)</h4>
@@ -311,6 +329,14 @@ const UI_STRINGS = {
 
     modalBackdrop.hidden = false;
 
+    modalCard.querySelectorAll('[data-reveal-answer]').forEach(button => {
+      button.addEventListener('click', () => {
+        const answer = modalCard.querySelector(`[data-answer="${button.dataset.revealAnswer}"]`);
+        answer.hidden = !answer.hidden;
+        button.textContent = answer.hidden ? 'விடையைப் பார்க்க' : 'விடையை மறைக்க';
+      });
+    });
+
     modalCard.querySelector('#closeLessonBtn').addEventListener('click', () => {
       modalBackdrop.hidden = true;
     });
@@ -326,7 +352,7 @@ const UI_STRINGS = {
       }
       await saveState(state);
       updateSidebarStats();
-      openLessonModal(topicId);
+      openLessonModal(topicId, mode);
       renderView();
     });
 
@@ -340,7 +366,7 @@ const UI_STRINGS = {
       state.revised[topicId] = cur;
       await saveState(state);
       toast(cur.needsReview ? 'மீள்பார்வைப் பட்டியலில் சேர்க்கப்பட்டது' : 'மீள்பார்வை முடிந்தது எனப் பதிவானது');
-      openLessonModal(topicId);
+      openLessonModal(topicId, mode);
       renderView();
     });
 
@@ -349,7 +375,7 @@ const UI_STRINGS = {
       if (!state.bookmarks[topicId]) delete state.bookmarks[topicId];
       await saveState(state);
       toast(state.bookmarks[topicId] ? 'தலைப்பு சேமிக்கப்பட்டது' : 'சேமிப்பிலிருந்து நீக்கப்பட்டது');
-      openLessonModal(topicId);
+      openLessonModal(topicId, mode);
       renderView();
     });
 
@@ -369,10 +395,10 @@ const UI_STRINGS = {
     });
 
     modalCard.querySelector('#prevTopicBtn')?.addEventListener('click', () => {
-      if (prevTopic) openLessonModal(prevTopic.id);
+      if (prevTopic) openLessonModal(prevTopic.id, mode);
     });
     modalCard.querySelector('#nextTopicBtn')?.addEventListener('click', () => {
-      if (nextTopic) openLessonModal(nextTopic.id);
+      if (nextTopic) openLessonModal(nextTopic.id, mode);
     });
   }
 
@@ -383,7 +409,7 @@ const UI_STRINGS = {
     if (e.key === 'Escape' && !modalBackdrop.hidden) modalBackdrop.hidden = true;
   });
 
-  // View 1: Home
+  // View 1: Home; keep the syllabus hierarchy as Subject → Unit → Topic.
   function renderHome() {
     const st = getStats();
     const streak = getStreakCount(state.activeDates);
@@ -468,11 +494,47 @@ const UI_STRINGS = {
         <button class="btn btn-soft" id="openEnglishStudy">Syllabus பார்க்க →</button>
       </section>
 
+      <section class="home-library">
+        <h2>விரைவான அணுகல்</h2>
+        <div class="service-links">
+          <button class="service-banner jobs" id="homeStudyShortcut" type="button"><span>தினசரி படிப்பு</span><strong>குறிப்புகள் &amp; கேள்வி–பதில்</strong></button>
+          <button class="service-banner matrimony" id="homeExamShortcut" type="button"><span>Group IV தேர்வு</span><strong>பயிற்சி &amp; மாதிரித் தேர்வுகள்</strong></button>
+        </div>
+        <div class="library-title"><h2>அறிவுக் களஞ்சியம்</h2><span aria-hidden="true">→</span></div>
+        <div class="library-grid">
+          <button class="library-card" data-open-sub="TAMIL"><span class="library-cover cover-tamil">பொதுத்தமிழ்</span><strong>பொதுத்தமிழ்</strong></button>
+          <button class="library-card" data-open-sub="GENERAL_STUDIES"><span class="library-cover cover-science">🫀<small>அறிவியல்</small></span><strong>அறிவியல்</strong></button>
+          <button class="library-card" data-open-sub="GENERAL_STUDIES"><span class="library-cover cover-society">🏇<small>சமூக அறிவியல்</small></span><strong>சமூக அறிவியல்</strong></button>
+          <button class="library-card" data-open-sub="APTITUDE_MENTAL_ABILITY"><span class="library-cover cover-maths">∑<small>கணிதம் திறனாய்வு</small></span><strong>கணிதம்</strong></button>
+        </div>
+        <div class="home-streak">
+          <h2>YOUR STREAK</h2>
+          <div class="home-streak-panel"><strong>${streak}</strong><span>day streak!</span><button class="btn btn-soft" id="shareStreakBtn">↗ Share</button></div>
+        </div>
+      </section>
+
       <div class="notice">
         <strong>பாடத்திட்டம் &amp; வினா குறிப்பு:</strong> ${esc(data.syllabus.exam.sourceNote[lang] || data.syllabus.exam.sourceNote.ta)}
         மேலும் பயிற்சி வினாக்கள் அனைத்தும் Original Exam-Pattern Practice Questions (முந்தைய ஆண்டு வினாத்தாள் என உரிமை கோரப்படாதவை).
       </div>
     `;
+
+    mainEl.querySelector('#shareStreakBtn')?.addEventListener('click', async () => {
+      const text = `நான் ${streak} நாள் தொடர்ந்து படித்து வருகிறேன்!`;
+      if (navigator.share) {
+        try { await navigator.share({ title: 'TNPSC Streak', text }); } catch { /* Share sheet dismissed. */ }
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(text);
+        toast('பகிர்வு செய்தி நகலெடுக்கப்பட்டது');
+      }
+    });
+
+    mainEl.querySelector('#homeStudyShortcut')?.addEventListener('click', () => {
+      studyFilter.subject = 'ALL';
+      studyFilter.mode = 'notes';
+      navigate('study');
+    });
+    mainEl.querySelector('#homeExamShortcut')?.addEventListener('click', () => navigate('test'));
 
     mainEl.querySelector('#heroResumeStudy').addEventListener('click', () => {
       openLessonModal(st.nextTopic.id);
@@ -488,15 +550,79 @@ const UI_STRINGS = {
       testCtrl.launchMockExam();
     });
     mainEl.querySelectorAll('[data-open-sub]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        studyFilter.subject = btn.dataset.openSub;
-        navigate('study');
-      });
+      btn.addEventListener('click', () => showSubjectOptions(btn.dataset.openSub));
     });
     mainEl.querySelector('#openEnglishStudy').addEventListener('click', () => {
       studyFilter.subject = 'GENERAL_ENGLISH';
       navigate('study');
     });
+  }
+
+  function showSubjectOptions(subjectId) {
+    const subject = data.studySubjects.find(item => item.id === subjectId);
+    if (!subject) return;
+    document.querySelector('#subjectOptionsSheet')?.remove();
+    const sheet = document.createElement('div');
+    sheet.id = 'subjectOptionsSheet';
+    sheet.className = 'subject-sheet-backdrop';
+    sheet.innerHTML = `
+      <section class="subject-sheet" role="dialog" aria-modal="true" aria-labelledby="subjectSheetTitle">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <h2 id="subjectSheetTitle">${esc(subject.name.ta)}</h2>
+        <div class="subject-options-grid">
+          <button class="subject-option notes-option" data-option="notes"><span aria-hidden="true">📋</span><strong>குறிப்புகள்</strong></button>
+          <button class="subject-option qa-option" data-option="qa"><span aria-hidden="true">💬</span><strong>கேள்வி / பதில்</strong></button>
+          <button class="subject-option practice-option" data-option="practice"><span aria-hidden="true">✍️</span><strong>பயிற்சி</strong></button>
+          <button class="subject-option exam-option" data-option="exam"><span aria-hidden="true">📝</span><strong>தேர்வு</strong></button>
+        </div>
+      </section>`;
+    document.body.append(sheet);
+    const openStudy = mode => {
+      studyFilter.subject = subjectId;
+      studyFilter.mode = mode;
+      sheet.remove();
+      navigate('study');
+    };
+    sheet.querySelector('.sheet-handle').addEventListener('click', () => sheet.remove());
+    sheet.addEventListener('click', event => { if (event.target === sheet) sheet.remove(); });
+    sheet.querySelectorAll('[data-option]').forEach(option => option.addEventListener('click', () => {
+      const kind = option.dataset.option;
+      if (kind === 'notes' || kind === 'qa') return openStudy(kind);
+      if (kind === 'exam') {
+        sheet.remove();
+        setNavActive('test');
+        renderView();
+        testCtrl.launchSubjectExam(subjectId);
+        return;
+      }
+      sheet.remove();
+      showPracticeCount(subjectId, subject.name.ta);
+    }));
+  }
+
+  function showPracticeCount(subjectId, subjectName) {
+    document.querySelector('#practiceCountSheet')?.remove();
+    const pool = data.questionsBySubject[subjectId] || [];
+    const sheet = document.createElement('div');
+    sheet.id = 'practiceCountSheet';
+    sheet.className = 'subject-sheet-backdrop';
+    sheet.innerHTML = `
+      <section class="subject-sheet practice-count-sheet" role="dialog" aria-modal="true" aria-labelledby="practiceCountTitle">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <h2 id="practiceCountTitle">${esc(subjectName)} · பயிற்சி</h2>
+        <p class="muted">எத்தனை கேள்விகள் பயிற்சி செய்ய விரும்புகிறீர்கள்?</p>
+        <div class="practice-count-options">${[20, 50, 70].map(count => `<button class="practice-count-button" data-practice-count="${count}" ${pool.length < count ? 'disabled' : ''}><strong>${count}</strong><span>கேள்விகள்</span></button>`).join('')}</div>
+        ${pool.length < 20 ? '<p class="muted">இந்தப் பாடத்தில் தற்போது போதுமான பயிற்சி வினாக்கள் இல்லை.</p>' : ''}
+      </section>`;
+    document.body.append(sheet);
+    sheet.addEventListener('click', event => { if (event.target === sheet) sheet.remove(); });
+    sheet.querySelectorAll('[data-practice-count]').forEach(button => button.addEventListener('click', () => {
+      const count = Number(button.dataset.practiceCount);
+      sheet.remove();
+      setNavActive('test');
+      renderView();
+      testCtrl.launchSubjectQuiz(subjectId, count);
+    }));
   }
 
   // View 2: Study Hub
@@ -507,6 +633,7 @@ const UI_STRINGS = {
     const unitsHtml = subjects.flatMap(sub =>
       sub.units.map(unit => {
         const filteredItems = unit.items.filter(item => {
+          if (studyFilter.mode === 'qa' && !data.questions.some(question => question.topicId === item.id)) return false;
           const isStudied = Boolean(state.studied[item.id]);
           const needsRev = Boolean(state.revised[item.id]?.needsReview);
           const isSaved = Boolean(state.bookmarks[item.id]);
@@ -581,7 +708,7 @@ const UI_STRINGS = {
         <div class="card-head">
           <div>
             <h2>பாடத்திட்டம் &amp; தினசரிப் படிப்பு</h2>
-            <p class="muted">எந்தத் தலைப்பையும் கிளிக் செய்து பாடக் குறிப்புகள், உதாரணங்கள் மற்றும் தேர்வுக் குறிப்பைப் படிக்கலாம்.</p>
+            <p class="muted">பாடக்குறிப்புகள், கேள்வி–பதில்கள், பயிற்சி, தேர்வு எனத் தனித்தனியாகத் தேர்வு செய்யலாம்.</p>
           </div>
         </div>
         <div class="tabs">
@@ -590,6 +717,11 @@ const UI_STRINGS = {
           <button class="tab-btn ${studyFilter.subject === 'GENERAL_STUDIES' ? 'active' : ''}" data-subtab="GENERAL_STUDIES">பொது அறிவு (43)</button>
           <button class="tab-btn ${studyFilter.subject === 'APTITUDE_MENTAL_ABILITY' ? 'active' : ''}" data-subtab="APTITUDE_MENTAL_ABILITY">திறனறிவு (16 அதிகாரப்பூர்வம் + 4 கூடுதல் பயிற்சி)</button>
           <button class="tab-btn ${studyFilter.subject === 'GENERAL_ENGLISH' ? 'active' : ''}" data-subtab="GENERAL_ENGLISH">General English · தகுதியுள்ளவர்</button>
+        </div>
+        <div class="tabs study-mode-tabs" aria-label="படிப்பு வகை">
+          <button class="tab-btn ${studyFilter.mode === 'notes' ? 'active' : ''}" data-study-mode="notes">📖 குறிப்புகள்</button>
+          <button class="tab-btn ${studyFilter.mode === 'qa' ? 'active' : ''}" data-study-mode="qa">💬 கேள்வி / பதில்</button>
+          <button class="tab-btn ${studyFilter.mode === 'all' ? 'active' : ''}" data-study-mode="all">அனைத்தும்</button>
         </div>
         <div class="toolbar">
           <input class="input" id="studySearch" type="search" value="${esc(studyFilter.query)}" placeholder="தலைப்பு, எண் (TA-U1-01) அல்லது தலைப்புச் சொல் தேடுங்கள்…">
@@ -609,6 +741,13 @@ const UI_STRINGS = {
     mainEl.querySelectorAll('[data-subtab]').forEach(btn => {
       btn.addEventListener('click', () => {
         studyFilter.subject = btn.dataset.subtab;
+        renderStudy();
+      });
+    });
+
+    mainEl.querySelectorAll('[data-study-mode]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        studyFilter.mode = btn.dataset.studyMode;
         renderStudy();
       });
     });
@@ -666,7 +805,7 @@ const UI_STRINGS = {
     });
 
     mainEl.querySelectorAll('[data-open-lesson]').forEach(btn => {
-      btn.addEventListener('click', () => openLessonModal(btn.dataset.openLesson));
+      btn.addEventListener('click', () => openLessonModal(btn.dataset.openLesson, studyFilter.mode));
     });
 
     mainEl.querySelectorAll('[data-unit-quiz]').forEach(btn => {

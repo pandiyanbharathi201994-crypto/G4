@@ -723,6 +723,35 @@ export function createTestController({ data, state, toast, onStateChange, getLan
     });
   }
 
+  function launchSubjectQuiz(subjectId, count) {
+    const subject = data.studySubjects.find(item => item.id === subjectId);
+    const pool = shuffle(data.questions.filter(question => question.subjectId === subjectId)).slice(0, count);
+    if (!pool.length) return;
+    startSession({
+      mode: 'practice',
+      title: `${subject ? subject.name.ta : 'பாடம்'} · ${pool.length} கேள்விகள்`,
+      questions: pool,
+      durationSec: 0,
+      instantFeedback: true
+    });
+  }
+
+  function launchSubjectExam(subjectId) {
+    const subject = data.studySubjects.find(item => item.id === subjectId);
+    const pool = shuffle(officialQuestions(subjectId));
+    if (!pool.length) {
+      toast('இந்தப் பாடத்திற்கான தேர்வு வினாக்கள் இன்னும் இல்லை.');
+      return;
+    }
+    startSession({
+      mode: 'subject-exam',
+      title: `${subject ? subject.name.ta : 'பாடம்'} · பாடத் தேர்வு`,
+      questions: pool,
+      durationSec: pool.length * 54,
+      instantFeedback: false
+    });
+  }
+
   function launchDailyQuiz() {
     startSession({
       mode: 'daily',
@@ -752,6 +781,8 @@ export function createTestController({ data, state, toast, onStateChange, getLan
   return {
     renderInto,
     launchUnitQuiz,
+    launchSubjectQuiz,
+    launchSubjectExam,
     launchDailyQuiz,
     launchMockExam,
     pauseIfRunning() {
